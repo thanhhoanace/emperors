@@ -1,236 +1,184 @@
-# TAM QUOC LOAN NHAP - HANDOFF
+# TAM QUOC LOAN NHAP — HANDOFF
 
-**Project:** Three Kingdoms multi-agent simulation  
-**Location:** `/Users/hoannt1/1-Projects/2.claw/emperors/`  
-**Last Updated:** 2026-06-15  
-**Current Focus:** Visual map restyle toward a Civ-like 3D strategy map  
-**Status:** Ready for another worker to continue visual polish
-
----
-
-## Current State
-
-The app is a single-page Three.js frontend backed by a Node/Express/WebSocket simulation server.
-
-- `index.html` contains the 3D scene, map data, visual layer, UI, and WebSocket client.
-- `scripts/server.js` runs the live tick simulation and serves static files.
-- Local CC0 assets now live under `assets/`.
-- Main browser target should be `http://localhost:3000/`. Avoid `file://` because asset loading can fail or behave differently.
-
-Recent visual work changed the map from crude procedural props toward local asset/procedural terrain:
-
-- Added local asset manifest and loader:
-  - `assets/manifest.json`
-  - `assets/models/nature/`
-  - `assets/models/roads/`
-  - `assets/textures/terrain/`
-  - `assets/textures/water/`
-  - `assets/SOURCE.md`
-- Imported `GLTFLoader` and `SkeletonUtils.clone` in `index.html`.
-- Added `AssetManager` with model/texture cache and fallback behavior.
-- Changed terrain textures to local SVG textures.
-- Changed trees/brush/bamboo to local GLB clones.
-- Reduced tree scale after user feedback because trees were larger than citadels.
-- Expanded map scale to reduce density:
-  - `MAP_SCALE = 30`
-  - `FEATURE_SCALE = 16`
-- Increased terrain relief:
-  - `TERRAIN_HEIGHT_MULT = 1.75`
-- Replaced standalone mountain rock assets with procedural mountain ranges:
-  - `MOUNTAINS` path data now drives clusters of multiple cone peaks.
-  - Each range has ridge underlay and snow caps.
-  - This was done because Kenney rock assets looked like isolated props, not Civ-like terrain ranges.
-- Reduced fog and increased terrain color saturation.
-- Adjusted lighting so mountains read better without returning to heavy shadow artifacts.
-- Lowered citadel wall/tower proportions and fixed battlement coordinate placement because wall segments were showing as large rectangular placeholder blocks.
+**Project:** Three Kingdoms multi-agent simulation (web)
+**Location:** `/Users/hoannt1/1-Projects/2.claw/emperors/`
+**Last Updated:** 2026-06-20
+**Current Focus:** Map terrain base — Civ6 look + TW:3K geography
+**Status:** Terrain base renders but is visually far from target (see Evaluation)
 
 ---
 
-## Important User Feedback
+## Source of truth (read these first, in order)
 
-The user is judging this visually in the browser. Main complaints so far:
+1. `DESIGN.md` — product vision, map-first UX, UI target.
+2. `VISUAL_SOT.md` — **authoritative visual spec** (look, geography, assets, calibration targets C1–C8). If anything disagrees, this file wins.
+2b. `PLAN_TERRAIN_C1C5.md` — **active implementation task list** (detailed, file-level steps for the C1–C5 fixes). Execute this next.
+3. `assets/README.md` + `assets/manifest.json` + `assets/SOURCE.md` — the only approved runtime assets.
+4. `tools/twtk_ref/anchors.json` — TW:3K geographic anchors.
 
-1. Mountain assets looked ugly and did not represent mountain ranges.
-2. Map density was too high.
-3. Trees were too large compared with citadels.
-4. Terrain colors were too washed out.
-5. Rectangular blocks near routes/citadels looked like unfinished placeholders.
-6. The target style is at least close to Civilization VI: readable terrain bands, clear mountain ranges, smaller forest clusters, visible roads/rivers, saturated map colors.
-
-The last direct ask before this handoff was to update documentation so another worker can continue.
-
----
-
-## Key Files
-
-```text
-emperors/
-├── index.html
-├── scripts/
-│   ├── server.js
-│   └── simulation.js
-├── assets/
-│   ├── manifest.json
-│   ├── SOURCE.md
-│   ├── licenses/
-│   ├── models/
-│   └── textures/
-├── images/
-│   ├── image.png
-│   ├── image copy.png
-│   ├── image copy 2.png
-│   ├── image copy 3.png
-│   ├── image copy 4.png
-│   └── image copy 5.png
-├── package.json
-├── DESIGN-DOCUMENT.md
-└── HANDOFF.md
-```
-
-`images/` contains the visual references the user wants to approximate. They are Civ-like terrain/map references. Treat them as visual guidance only; do not copy proprietary assets.
+Older docs (`TECH_DESIGN.md`, `AGENTS.md`, `LOOP_RUNBOOK.md`, `README.md`,
+`visual_specs/**`, `gates/VISUAL_GATES.md`) still contain **stale references**
+(`index.html`, `scripts/server.js`, `localhost:3000`, `160×120`, KayKit ground,
+`hexSurface`). Reconcile them to `VISUAL_SOT.md` before trusting them.
 
 ---
 
-## How To Run
+## How to run & verify
 
 ```bash
-cd /Users/hoannt1/1-Projects/2.claw/emperors
-npm start
+npm run dev          # Vite dev server → http://localhost:5173/terrain.html (may bump to 5174)
+npm run build        # production build
 ```
 
-Open:
+Runtime verification hooks (in `src/main.js`):
+- `window.__SCENE_READY` — true when async layers loaded.
+- `window.__setView('overview'|'strategy'|'close')` — camera presets.
+- `window.__visualAudit()` — terrain/mountain/forest/water/renderer metrics.
 
-```text
-http://localhost:3000/
-```
-
-Use hard refresh after visual changes:
-
-```text
-Cmd+Shift+R
-```
-
-Browser cache has repeatedly caused stale visuals.
+Capture evidence to `screenshots/{overview,strategy,close}.png` + `.audit.json`.
 
 ---
 
-## Validation Commands
+## Architecture (current)
 
-There is no `make verify` target in this repo as of 2026-06-15.
-
-Use these checks after frontend edits:
-
-```bash
-node --input-type=module - <<'NODE'
-const fs = await import('node:fs/promises');
-const html = await fs.readFile('index.html', 'utf8');
-const scripts = [...html.matchAll(/<script type="module">([\s\S]*?)<\/script>/g)].map(m => m[1]);
-await fs.writeFile('/tmp/emperors-index-check.mjs', scripts.join('\n'));
-NODE
-node --check /tmp/emperors-index-check.mjs
-```
-
-```bash
-node --input-type=module - <<'NODE'
-import fs from 'node:fs/promises';
-import path from 'node:path';
-const manifest = JSON.parse(await fs.readFile('assets/manifest.json', 'utf8'));
-const missing = [];
-for (const section of ['models', 'textures']) {
-  for (const [id, entry] of Object.entries(manifest[section] || {})) {
-    try { await fs.access(path.join(process.cwd(), entry.path)); }
-    catch { missing.push(`${section}.${id}: ${entry.path}`); }
-  }
-}
-if (missing.length) {
-  console.error('missing assets:\n' + missing.join('\n'));
-  process.exit(1);
-}
-console.log(`manifest ok: ${Object.keys(manifest.models || {}).length} models, ${Object.keys(manifest.textures || {}).length} textures`);
-NODE
-```
-
-```bash
-curl -I --max-time 3 http://localhost:3000/
-curl -I --max-time 3 http://localhost:3000/assets/manifest.json
-```
-
-Manual browser checks:
-
-- Open `http://localhost:3000/`.
-- Hard refresh.
-- Zoom in/out around Thuc Dao, Qinling, Daba, Wushan, Luoyang, Chengdu.
-- Confirm trees are smaller than citadels.
-- Confirm mountains read as continuous ranges, not standalone rocks.
-- Confirm rectangular wall blocks are less prominent.
-- Confirm roads/rivers remain visible.
-- Confirm console has no `404`, GLTF parse error, or syntax error.
+- **Entry:** `terrain.html` → `src/main.js`. No `index.html`, no Express map server.
+- **Grid:** pointy-top odd-r, **140 × 150** (`src/constants.js`, `TK_MAP`).
+- **Geo data:** `src/world/threekingdoms_data.js` — landmass inset into grid, E/S sea +
+  W/N land frontier, Yellow/Yangtze rivers, mountain spines, 42 commanderies / 13
+  provinces / 7 passes, all from TW anchors.
+- **Renderers:** `src/render/tileField.js` (continuous hex-celled surface), `src/render/mountains.js`
+  (glTF peaks), `src/render/rivers.js` (ribbons), `src/vegetation.js` (instanced trees),
+  `src/water.js` (E/S sea extensions only; in-map water is tile surface).
+- **Active assets:** `assets/models/props/drive-strategy-kit/glTF/*` (mountains, pine),
+  KayKit/Quaternius trees, Kenney `ground_river*`, terrain/water SVG textures. Everything
+  else is in `assets/archive/**` and must not be used.
 
 ---
 
-## Known Limitations
+## Evaluation — why the current build is far from target (2026-06-20)
 
-- The current mountain range implementation is procedural cone geometry. It is better than isolated rock props but still not as rich as Civ VI terrain.
-- Citadels are still procedural. There is no bundled high-quality Chinese citadel/city GLB yet.
-- Trees are GLB clones, not instanced meshes, so keep counts conservative.
-- The selected blue rectangle seen in user screenshots is the browser comment overlay, not app rendering.
-- In-app Browser automation tools were not exposed in the last working turn, so visual verification was limited to local HTTP/static checks plus user screenshots.
-- Harness commands are inconsistent in this folder:
-  - `ezh-status` was not available in PATH from `emperors/`.
-  - `make verify` has no target.
-  - Related harness helper files appear under sibling `../claw-infra/`, not directly in this project.
+Evidence: `screenshots/eval-overview.png`, `screenshots/eval-strategy.png`, audit JSON.
 
----
+1. **Mountains regressed (biggest issue).** `src/render/mountains.js` places small
+   `Mountain_Single.gltf`/`MountainLarge_Single.gltf` instances (`maxRelief ≈ 2.9`,
+   tiny vs `HEX_SIZE`) plus flat grey "ridge body / foothill" ground mattes. Result:
+   isolated grey pebbles in a dotted line over grey smudges — not snow-capped ranges.
+   → Fails VISUAL_SOT C1/C2.
+2. **No real relief.** `tileField` elevation steps were shrunk (`LOWLAND_STEP 0.09`,
+   `MOUNTAIN_STEP 0.13`). Terrain reads as a flat board; mountains don't tower. → C3.
+3. **Washed-out, mottled color.** Low saturation + noisy per-tile jitter → patchwork,
+   not clean saturated biome bands. → C4.
+4. **Forests too sparse.** ~488 single-tree instances over ~7,800 forest tiles ⇒ dotted,
+   not canopy masses. → C5.
+5. **OK:** rivers (thin blue, continuous), organic coast (no square corners), E/S-sea /
+   W/N-frontier framing, perf (~416k tris). Keep these.
 
-## Asset Policy
-
-Current local assets are CC0 from Kenney. See `assets/SOURCE.md`.
-
-Do not use or extract assets from Civilization or any commercial game.
-
-Recommended next asset direction:
-
-- Keep Kenney for quick legal fallback.
-- Consider Quaternius CC0 stylized nature/building packs for a better Civ-like low-poly look.
-- If replacing assets, prefer `.glb`/`.gltf` directly.
-- If a pack only provides `.fbx`/`.obj`, convert to `.glb` in a repeatable step and document it.
-- Always add source/license notes to `assets/SOURCE.md` and a local license file under `assets/licenses/`.
+Net: the build reads as a flat, pale, dotted hex board — neither the vibrant Civ6
+diorama nor the TW watercolor map.
 
 ---
 
-## Suggested Next Worker Tasks
+## Next worker tasks (priority order)
 
-1. **Visual QA pass in browser**
-   - Use the current screenshot feedback as acceptance criteria.
-   - Focus around Thuc Dao, Qinling, Chengdu, Luoyang.
+1. **Mountains** — replace dotted small peaks + grey mattes with tall connected ranges
+   (use `Mountain_Group_1/2` along spines, scale relief to C1, add snow caps C2, delete
+   the flat ground mattes).
+2. **Relief** — restore terrain elevation stepping so plains/hills/mountains separate (C3).
+3. **Color** — raise saturation, reduce per-tile jitter, clean biome bands (C4).
+4. **Forests** — denser canopy on forest tiles (C5).
+5. Re-verify all three presets against `VISUAL_SOT.md §6` and refresh screenshots/audit.
 
-2. **Improve mountain ranges**
-   - Current procedural peaks should be tuned for Civ-like ridges.
-   - Add more natural silhouettes: varied peak count, flatter foothills, ridge shoulder color, snow only on high ranges.
-   - Keep ranges driven by `MOUNTAINS`; do not place independent rock props.
-
-3. **Replace citadel placeholder geometry**
-   - Procedural citadels are still visually crude.
-   - Either source CC0 Chinese/Asian architecture GLBs or create better local procedural pagoda/city clusters.
-   - Avoid tall rectangular wall slabs.
-
-4. **Improve roads and rivers**
-   - Roads are visible but still broad/ribbon-like.
-   - Rivers need better shore blending and should sit naturally in terrain channels.
-
-5. **Tune labels and density**
-   - Map scale is larger now, but labels can still overlap.
-   - Consider distance-based label visibility or priority tiers.
-
-6. **Performance check**
-   - Tree GLB clone count is intentionally conservative.
-   - If adding more assets, measure FPS by zooming out and panning.
+Do NOT: reintroduce discrete hex prisms, terrain side walls, mountain plinths,
+rectangular frontier/water mattes, KayKit hex ground, archived/photoscan assets,
+sea on all four sides, or the deleted `index.html`/Express app.
 
 ---
 
-## Do Not Change Without Need
+## LOOP_MEMORY — 2026-06-20 C1-C5 terrain pass
 
-- Simulation schema and server protocol.
-- `PROVINCES`, `RIVERS`, `MOUNTAINS`, `CITADELS`, faction ids, and gameplay fields unless the task explicitly asks for data changes.
-- The app is intentionally still a single `index.html` for now. Do not introduce a bundler unless the user approves a larger refactor.
+### Attempts
 
+| Loop | Scope | Result | Notes |
+| --- | --- | --- | --- |
+| Baseline observation | VIS-01, VIS-02, VIS-03 | FAIL | `maxRelief≈2.9`, only single/large mountain assets, flat grey ridge mattes, ~488 forest instances over ~7.8k forest tiles. |
+| 1 | C1-C5 structural patch | PARTIAL | Group mountain assets, stronger tile relief, saturated biome palette, denser forest canopy. Failed perf budget with ~3.17M triangles and forest material read too black. |
+| 2 | C1-C5 correction | PASS with runtime evidence | Forest cap reduced to 11k instances, material no longer multiplies texture/base/instance colors, runtime captures clean. Overview audit: `maxReliefHex=7.21`, `snowCapCount=254`, `flatMatteMeshCount=0`, `coverageRatio=0.44`, `triangles=2458980`. |
+
+### Failed Approaches To Avoid
+
+- Do not restore flat ridge/foothill matte bodies for mountain mass; they read as grey smudges and fail C1/C2.
+- Do not return to sparse one-tree sampling (~488 instances); it fails C5 canopy mass.
+- Do not use a 16k forest instance cap with current assets; it pushes renderer triangles above the 2.5M visual budget.
+- Do not multiply forest material color by per-instance green color while retaining dark glTF material/texture colors; it makes trees visually black.
+
+### Current State
+
+- Evidence refreshed: `screenshots/overview.png`, `screenshots/strategy.png`, `screenshots/close.png` plus matching `.audit.json` files.
+- Selected gates passed mechanically: VIS-01 terrain readability, VIS-02 mountain barriers, VIS-03 forest biome mass.
+- Remaining review is subjective art direction only: user should approve whether the denser forest visual is acceptable for the Civ6-like diorama target.
+
+---
+
+## LOOP_MEMORY — 2026-06-20 Terrain R3 continuous-ground correction
+
+### Decision Update
+
+- `PLAN_TERRAIN_C1C5.md` Round 3 supersedes the old discrete prism model.
+- Ground must remain a continuous shared-vertex hex-celled surface with faint outlines only.
+- Mountain height comes from glTF peak assets and near-uniform scale; do not add raised terrain plinths under mountains.
+- W/N frontier and E/S sea are data classifications (`isFrontier`, `isSea`, `isVoid`), not rectangular overlay meshes.
+
+### Attempts
+
+| Loop | Scope | Result | Notes |
+| --- | --- | --- | --- |
+| 1 | R3-A/B/D | PARTIAL | Replaced tileField prism instances with continuous mesh; removed mountain plinth; added `closeup` capture. Closeup passed, but overview still showed a rectangular north/east sea frame. |
+| 2 | R3-C | PARTIAL | Added ragged W/N frontier and void classifications. Reduced frame, but north/right water still formed a straight full-grid band. |
+| 3 | R3-C final | PASS with runtime evidence | Tightened `isSea()` to east/south organic masks. Final audit: `meshType=continuous_hex_surface`, `prismInstanceCount=0`, `sideWallCount=0`, `mountainPlinthRemoved=true`, `frontierMatteCount=0`, `fullGridWaterPlane=false`, `waterTileCount=5974`, `voidTileCount=2761`, `maxReliefHex=7.01`, `triangles=2035601`. |
+
+### Evidence
+
+- `screenshots/r3-loop3-overview.png` + `.audit.json`
+- `screenshots/r3-loop3-strategy.png` + `.audit.json`
+- `screenshots/r3-loop3-close.png` + `.audit.json`
+- `screenshots/r3-loop3-closeup.png` + `.audit.json`
+
+### Failed Approaches To Avoid
+
+- Do not rebuild ground as independent top + side-wall hex prisms.
+- Do not use a raised grey terrain plinth under mountain assets.
+- Do not draw full-grid water planes or rectangular `frontier_north` / `frontier_west` mattes.
+- Do not classify all off-land right/bottom grid cells as sea with broad `qf/rf` thresholds; it recreates a rectangular frame.
+
+---
+
+## LOOP_MEMORY — 2026-06-24 Asset Gallery Complete Folder Sweep
+
+### Scope
+
+- Updated `asset-gallery.html` / `src/assetGallery.js` coverage so artist review includes both approved active assets and archive candidates.
+- Added previously missing folder coverage:
+  - `assets/archive/unused-models-2026-06-20/models/decoration`
+  - `assets/archive/unused-models-2026-06-20/models/roads`
+  - `assets/models/buildings/chinese`
+  - `assets/models/buildings/green`
+  - `assets/models`
+
+### Current Gallery Inventory
+
+- Total: 42 Three.js-loadable assets.
+- Active: 28.
+- Archive candidates: 14.
+- Runtime categories: mountains 10, rivers 2, trees 7, buildings 6, Chinese buildings 6, props 5, decoration 2, road pieces 4.
+
+### Verification
+
+- `npm run build` passed.
+- `node tools/capture.js --url http://127.0.0.1:5173/asset-gallery.html --view overview --out screenshots/asset-gallery-cleaned-42.png --width 1600 --height 1000 --timeout 120000 --settle 2500` passed.
+- Audit: `loaded=42`, `failed=0`, `total=42`, `consoleErrors=[]`, `pageErrors=[]`, `assetErrors=[]`.
+
+### Notes
+
+- Fixed archive cloud GLTF texture references to point at the active nature texture: `../../../../../models/decoration/nature/hexagons_medieval.png`.
+- Removed archive hex assets plus `stone_bridge.glb` and `pagoda.glb` per user cleanup request.
+- Archive assets remain visibly marked as `ARCHIVE` in the gallery sidebar/index.

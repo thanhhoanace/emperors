@@ -1,6 +1,8 @@
 # 👑 TAM QUỐC LOẠN NHẬP (Three Kingdoms Warlords Sim)
 > **Mô Phỏng Quân Chủ Xuyên Không 3D — Real-Time Multi-Agent Simulation**
 
+> ⚠️ **Consistency note (2026-06-20):** run instructions below may be stale. The map app is Vite + Three.js: `npm run dev` → `http://localhost:5173/terrain.html`. Authoritative docs: `VISUAL_SOT.md`, `DESIGN.md`, `HANDOFF.md`, `PLAN_TERRAIN_C1C5.md`, `assets/README.md`. Ignore references to `index.html`, `scripts/server.js`, or `localhost:3000`.
+
 [![Three.js](https://img.shields.io/badge/Three.js-r128-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![Node.js](https://img.shields.io/badge/Node.js-v18+-green?style=for-the-badge&logo=node.js)](https://nodejs.org/)
 [![Express](https://img.shields.io/badge/Express-v4-lightgrey?style=for-the-badge&logo=express)](https://expressjs.com/)
@@ -105,7 +107,7 @@ emperors/
 │   └── shadow-qa.mjs        # Script tự động kiểm tra tích hợp tài nguyên
 ├── index.html               # Frontend chính (Scene Three.js, Camera & Dashboard UI)
 ├── package.json             # NPM project manifest
-├── DESIGN-DOCUMENT.md       # Tài liệu thiết kế chi tiết gameplay & visual
+├── DESIGN.md       # Tài liệu thiết kế chi tiết gameplay & visual
 ├── HANDOFF.md               # Tài liệu bàn giao kỹ thuật & tiến độ
 └── README.md                # Tài liệu hướng dẫn sử dụng dự án
 ```

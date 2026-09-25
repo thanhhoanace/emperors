@@ -1,0 +1,1409 @@
+{
+"3k_dlc06_gu_pass": {
+"name": "Gu Pass",
+"q": 0.556,
+"r": 0.215,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_hangu_pass": {
+"name": "Hangu Pass",
+"q": 0.533,
+"r": 0.301,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_hedong_resource_2": {
+"name": "Pingyang",
+"q": 0.511,
+"r": 0.229,
+"cap": false,
+"icon": "iron"
+},
+"3k_dlc06_hulao_pass": {
+"name": "Hulao Pass",
+"q": 0.674,
+"r": 0.29,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_jiameng_pass": {
+"name": "Jiameng Pass",
+"q": 0.277,
+"r": 0.368,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_jianning_resource_3": {
+"name": "Dianchi",
+"q": 0.131,
+"r": 0.717,
+"cap": false,
+"icon": "copper"
+},
+"3k_dlc06_jiaozhi_resource_3": {
+"name": "Wanwen",
+"q": 0.267,
+"r": 0.771,
+"cap": false,
+"icon": "lumber"
+},
+"3k_dlc06_jiuzhen_capital": {
+"name": "Xupu",
+"q": 0.272,
+"r": 0.928,
+"cap": true,
+"icon": "city"
+},
+"3k_dlc06_jiuzhen_resource_1": {
+"name": "Rinan",
+"q": 0.276,
+"r": 1.0,
+"cap": false,
+"icon": "lumber"
+},
+"3k_dlc06_kui_pass": {
+"name": "Kui Pass",
+"q": 0.471,
+"r": 0.448,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_liaodong_capital": {
+"name": "Xiangping",
+"q": 0.992,
+"r": 0.041,
+"cap": true,
+"icon": "city"
+},
+"3k_dlc06_liaodong_resource_1": {
+"name": "Xuantu",
+"q": 0.956,
+"r": 0.0,
+"cap": false,
+"icon": "lumber"
+},
+"3k_dlc06_qi_pass": {
+"name": "Qi Pass",
+"q": 0.549,
+"r": 0.28,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_san_pass": {
+"name": "San Pass",
+"q": 0.331,
+"r": 0.296,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_shangdang_resource_2": {
+"name": "Zhixian",
+"q": 0.615,
+"r": 0.256,
+"cap": false,
+"icon": "farms"
+},
+"3k_dlc06_tong_pass": {
+"name": "Tong Pass",
+"q": 0.464,
+"r": 0.301,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_wu_pass": {
+"name": "Wu Pass",
+"q": 0.45,
+"r": 0.319,
+"cap": true,
+"icon": "gate_pass"
+},
+"3k_dlc06_xiapi_capital": {
+"name": "Xiapi",
+"q": 0.82,
+"r": 0.345,
+"cap": true,
+"icon": "city"
+},
+"3k_dlc06_xiapi_resource_1": {
+"name": "Xuexian",
+"q": 0.824,
+"r": 0.311,
+"cap": false,
+"icon": "farms"
+},
+"3k_dlc06_yongchang_capital": {
+"name": "Buwei",
+"q": 0.0,
+"r": 0.711,
+"cap": true,
+"icon": "city"
+},
+"3k_dlc06_yongchang_resource_1": {
+"name": "Yongshou",
+"q": 0.077,
+"r": 0.749,
+"cap": false,
+"icon": "spice"
+},
+"3k_dlc06_yunnan_capital": {
+"name": "Longdong",
+"q": 0.045,
+"r": 0.684,
+"cap": true,
+"icon": "city"
+},
+"3k_dlc06_yunnan_resource_1": {
+"name": "Qingling",
+"q": 0.093,
+"r": 0.681,
+"cap": false,
+"icon": "iron"
+},
+"3k_dlc06_yunnan_resource_2": {
+"name": "Yuexi",
+"q": 0.102,
+"r": 0.619,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_anding_capital": {
+"name": "Linjing",
+"q": 0.348,
+"r": 0.229,
+"cap": true,
+"icon": "city"
+},
+"3k_main_anding_resource_1": {
+"name": "Gaonu",
+"q": 0.424,
+"r": 0.199,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_anding_resource_2": {
+"name": "Canluan",
+"q": 0.353,
+"r": 0.195,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_anding_resource_3": {
+"name": "Sanshui",
+"q": 0.291,
+"r": 0.168,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_anping_capital": {
+"name": "Xindu",
+"q": 0.711,
+"r": 0.166,
+"cap": true,
+"icon": "city"
+},
+"3k_main_anping_resource_1": {
+"name": "Julu",
+"q": 0.657,
+"r": 0.181,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_badong_capital": {
+"name": "Yong'an",
+"q": 0.469,
+"r": 0.464,
+"cap": true,
+"icon": "city"
+},
+"3k_main_badong_resource_1": {
+"name": "Quren",
+"q": 0.408,
+"r": 0.495,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_badong_resource_2": {
+"name": "Linyuan",
+"q": 0.526,
+"r": 0.549,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_bajun_capital": {
+"name": "Jiangzhou",
+"q": 0.306,
+"r": 0.54,
+"cap": true,
+"icon": "city"
+},
+"3k_main_bajun_resource_1": {
+"name": "Danqu",
+"q": 0.356,
+"r": 0.43,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_baxi_capital": {
+"name": "Langzhong",
+"q": 0.291,
+"r": 0.431,
+"cap": true,
+"icon": "city"
+},
+"3k_main_baxi_resource_1": {
+"name": "Hanchang",
+"q": 0.339,
+"r": 0.388,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_baxi_resource_2": {
+"name": "Zitong",
+"q": 0.222,
+"r": 0.421,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_beihai_capital": {
+"name": "Juxian",
+"q": 0.857,
+"r": 0.207,
+"cap": true,
+"icon": "city"
+},
+"3k_main_beihai_resource_1": {
+"name": "Jimo",
+"q": 0.898,
+"r": 0.217,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_bohai_capital": {
+"name": "Nanpi",
+"q": 0.746,
+"r": 0.134,
+"cap": true,
+"icon": "city"
+},
+"3k_main_bohai_resource_1": {
+"name": "Zhangwu",
+"q": 0.785,
+"r": 0.123,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_cangwu_capital": {
+"name": "Guangxin",
+"q": 0.54,
+"r": 0.814,
+"cap": true,
+"icon": "city"
+},
+"3k_main_cangwu_resource_1": {
+"name": "Fuchuan",
+"q": 0.531,
+"r": 0.744,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_cangwu_resource_2": {
+"name": "Mengling",
+"q": 0.487,
+"r": 0.787,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_cangwu_resource_3": {
+"name": "Dingzhou",
+"q": 0.432,
+"r": 0.722,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_changan_capital": {
+"name": "Chang'an",
+"q": 0.405,
+"r": 0.305,
+"cap": true,
+"icon": "city"
+},
+"3k_main_changan_resource_1": {
+"name": "Lantian",
+"q": 0.414,
+"r": 0.334,
+"cap": false,
+"icon": "jade"
+},
+"3k_main_changsha_capital": {
+"name": "Linxiang",
+"q": 0.592,
+"r": 0.61,
+"cap": true,
+"icon": "city"
+},
+"3k_main_changsha_resource_1": {
+"name": "Chibi",
+"q": 0.62,
+"r": 0.56,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_changsha_resource_2": {
+"name": "Lingxian",
+"q": 0.566,
+"r": 0.663,
+"cap": false,
+"icon": "craftsmen_armour"
+},
+"3k_main_changsha_resource_3": {
+"name": "Chaling",
+"q": 0.613,
+"r": 0.674,
+"cap": false,
+"icon": "tea"
+},
+"3k_main_chengdu_capital": {
+"name": "Chengdu",
+"q": 0.178,
+"r": 0.486,
+"cap": true,
+"icon": "city"
+},
+"3k_main_chengdu_resource_1": {
+"name": "Hanjia",
+"q": 0.131,
+"r": 0.504,
+"cap": false,
+"icon": "craftsmen_armour"
+},
+"3k_main_chengdu_resource_2": {
+"name": "Luocheng",
+"q": 0.257,
+"r": 0.478,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_chengdu_resource_3": {
+"name": "Zizhong",
+"q": 0.217,
+"r": 0.513,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_chenjun_capital": {
+"name": "Suiyang",
+"q": 0.719,
+"r": 0.35,
+"cap": true,
+"icon": "city"
+},
+"3k_main_chenjun_resource_1": {
+"name": "Peixian",
+"q": 0.758,
+"r": 0.376,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_chenjun_resource_2": {
+"name": "Ruyang",
+"q": 0.662,
+"r": 0.388,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_chenjun_resource_3": {
+"name": "Liangxian",
+"q": 0.581,
+"r": 0.325,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_daijun_capital": {
+"name": "Gaoliu",
+"q": 0.681,
+"r": 0.076,
+"cap": true,
+"icon": "city"
+},
+"3k_main_daijun_resource_1": {
+"name": "Zhuo Lu",
+"q": 0.723,
+"r": 0.063,
+"cap": false,
+"icon": "horses"
+},
+"3k_main_donghai_capital": {
+"name": "Tanxian",
+"q": 0.854,
+"r": 0.321,
+"cap": true,
+"icon": "city"
+},
+"3k_main_donghai_resource_1": {
+"name": "Haixi",
+"q": 0.945,
+"r": 0.347,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_dongjun_capital": {
+"name": "Puyang",
+"q": 0.75,
+"r": 0.235,
+"cap": true,
+"icon": "city"
+},
+"3k_main_dongjun_resource_1": {
+"name": "Dongping",
+"q": 0.815,
+"r": 0.254,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_donglai_capital": {
+"name": "Huangxian",
+"q": 0.921,
+"r": 0.17,
+"cap": true,
+"icon": "city"
+},
+"3k_main_donglai_resource_1": {
+"name": "Changyang",
+"q": 0.977,
+"r": 0.2,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_dongou_capital": {
+"name": "Yongning",
+"q": 0.97,
+"r": 0.646,
+"cap": true,
+"icon": "city"
+},
+"3k_main_dongou_resource_1": {
+"name": "Wenma",
+"q": 0.933,
+"r": 0.695,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_fuling_capital": {
+"name": "Fuling",
+"q": 0.381,
+"r": 0.554,
+"cap": true,
+"icon": "city"
+},
+"3k_main_fuling_resource_1": {
+"name": "Jianwei",
+"q": 0.333,
+"r": 0.609,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_gaoliang_capital": {
+"name": "Siping",
+"q": 0.595,
+"r": 0.867,
+"cap": true,
+"icon": "city"
+},
+"3k_main_gaoliang_resource_1": {
+"name": "Anning",
+"q": 0.545,
+"r": 0.883,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_guangling_capital": {
+"name": "Huaiyin",
+"q": 0.893,
+"r": 0.383,
+"cap": true,
+"icon": "city"
+},
+"3k_main_guangling_resource_1": {
+"name": "Gaoyou",
+"q": 0.933,
+"r": 0.408,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_guangling_resource_2": {
+"name": "Jiangdu",
+"q": 0.946,
+"r": 0.44,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_hanzhong_capital": {
+"name": "Nanzheng",
+"q": 0.324,
+"r": 0.354,
+"cap": true,
+"icon": "city"
+},
+"3k_main_hanzhong_resource_1": {
+"name": "Meixian",
+"q": 0.361,
+"r": 0.314,
+"cap": false,
+"icon": "silk"
+},
+"3k_main_hedong_capital": {
+"name": "Anyi",
+"q": 0.492,
+"r": 0.262,
+"cap": true,
+"icon": "city"
+},
+"3k_main_hedong_resource_1": {
+"name": "Puzhou",
+"q": 0.464,
+"r": 0.271,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_henei_capital": {
+"name": "Huaixian",
+"q": 0.683,
+"r": 0.26,
+"cap": true,
+"icon": "city"
+},
+"3k_main_henei_resource_1": {
+"name": "Zhaoge",
+"q": 0.726,
+"r": 0.222,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_hepu_capital": {
+"name": "Hepu",
+"q": 0.417,
+"r": 0.886,
+"cap": true,
+"icon": "city"
+},
+"3k_main_hepu_resource_1": {
+"name": "Xuwen",
+"q": 0.489,
+"r": 0.908,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_hepu_resource_2": {
+"name": "Zhuya",
+"q": 0.486,
+"r": 0.979,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_jianan_capital": {
+"name": "Jian'an",
+"q": 0.876,
+"r": 0.655,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jianan_resource_1": {
+"name": "Jiangle",
+"q": 0.839,
+"r": 0.648,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_jianan_resource_2": {
+"name": "Jianping",
+"q": 0.894,
+"r": 0.601,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_jiangxia_capital": {
+"name": "Xiling",
+"q": 0.637,
+"r": 0.515,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jiangxia_resource_1": {
+"name": "Xiyang",
+"q": 0.669,
+"r": 0.484,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_jiangyang_capital": {
+"name": "Jiangyang",
+"q": 0.247,
+"r": 0.574,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jiangyang_resource_1": {
+"name": "Wuyang",
+"q": 0.17,
+"r": 0.538,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_jiangyang_resource_2": {
+"name": "Zhuti",
+"q": 0.188,
+"r": 0.599,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_jiangyang_resource_3": {
+"name": "Pingyi",
+"q": 0.254,
+"r": 0.61,
+"cap": false,
+"icon": "copper"
+},
+"3k_main_jianning_capital": {
+"name": "Weixian",
+"q": 0.17,
+"r": 0.684,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jianning_resource_1": {
+"name": "Tangao",
+"q": 0.207,
+"r": 0.677,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_jianning_resource_2": {
+"name": "Xiuyun",
+"q": 0.188,
+"r": 0.762,
+"cap": false,
+"icon": "spice"
+},
+"3k_main_jianye_capital": {
+"name": "Jianye",
+"q": 0.882,
+"r": 0.446,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jianye_resource_1": {
+"name": "Wu",
+"q": 0.977,
+"r": 0.477,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_jianye_resource_2": {
+"name": "Wanling",
+"q": 0.901,
+"r": 0.487,
+"cap": false,
+"icon": "copper"
+},
+"3k_main_jiaozhi_capital": {
+"name": "Longbien",
+"q": 0.304,
+"r": 0.874,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jiaozhi_resource_1": {
+"name": "Linchen",
+"q": 0.351,
+"r": 0.85,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_jiaozhi_resource_2": {
+"name": "Xisui",
+"q": 0.249,
+"r": 0.812,
+"cap": false,
+"icon": "tea"
+},
+"3k_main_jincheng_capital": {
+"name": "Jincheng",
+"q": 0.155,
+"r": 0.231,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jincheng_resource_1": {
+"name": "Zhanyin",
+"q": 0.232,
+"r": 0.195,
+"cap": false,
+"icon": "silk"
+},
+"3k_main_jincheng_resource_2": {
+"name": "Tianshui",
+"q": 0.254,
+"r": 0.256,
+"cap": false,
+"icon": "horses"
+},
+"3k_main_jingzhou_capital": {
+"name": "Jiangling",
+"q": 0.538,
+"r": 0.518,
+"cap": true,
+"icon": "city"
+},
+"3k_main_jingzhou_resource_1": {
+"name": "Huarong",
+"q": 0.586,
+"r": 0.5,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_kuaiji_capital": {
+"name": "Shanyin",
+"q": 0.973,
+"r": 0.54,
+"cap": true,
+"icon": "city"
+},
+"3k_main_kuaiji_resource_1": {
+"name": "Linhai",
+"q": 0.983,
+"r": 0.594,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_kuaiji_resource_2": {
+"name": "Wushang",
+"q": 0.934,
+"r": 0.572,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_langye_capital": {
+"name": "Dongwu",
+"q": 0.911,
+"r": 0.249,
+"cap": true,
+"icon": "city"
+},
+"3k_main_langye_resource_1": {
+"name": "Kaiyang",
+"q": 0.859,
+"r": 0.278,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_langye_resource_2": {
+"name": "Buji",
+"q": 0.943,
+"r": 0.225,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_lingling_capital": {
+"name": "Quanling",
+"q": 0.533,
+"r": 0.704,
+"cap": true,
+"icon": "city"
+},
+"3k_main_lingling_resource_1": {
+"name": "Chenxian",
+"q": 0.63,
+"r": 0.724,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_lingling_resource_2": {
+"name": "Nanping",
+"q": 0.586,
+"r": 0.751,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_lujiang_capital": {
+"name": "Hefei",
+"q": 0.763,
+"r": 0.48,
+"cap": true,
+"icon": "city"
+},
+"3k_main_lujiang_resource_1": {
+"name": "Xunyang",
+"q": 0.697,
+"r": 0.576,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_lujiang_resource_2": {
+"name": "Shuxian",
+"q": 0.773,
+"r": 0.523,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_luling_capital": {
+"name": "Yudu",
+"q": 0.696,
+"r": 0.72,
+"cap": true,
+"icon": "city"
+},
+"3k_main_luling_resource_1": {
+"name": "Yangdu",
+"q": 0.805,
+"r": 0.689,
+"cap": false,
+"icon": "copper"
+},
+"3k_main_luoyang_capital": {
+"name": "Luoyang",
+"q": 0.608,
+"r": 0.294,
+"cap": true,
+"icon": "city"
+},
+"3k_main_luoyang_resource_1": {
+"name": "Hongnong",
+"q": 0.487,
+"r": 0.294,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_nanhai_capital": {
+"name": "Panyu",
+"q": 0.654,
+"r": 0.848,
+"cap": true,
+"icon": "city"
+},
+"3k_main_nanhai_resource_1": {
+"name": "Longchuan",
+"q": 0.689,
+"r": 0.794,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_nanhai_resource_2": {
+"name": "Jieyang",
+"q": 0.791,
+"r": 0.83,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_nanyang_capital": {
+"name": "Wanxian",
+"q": 0.573,
+"r": 0.359,
+"cap": true,
+"icon": "city"
+},
+"3k_main_nanyang_resource_1": {
+"name": "Xinye",
+"q": 0.59,
+"r": 0.401,
+"cap": false,
+"icon": "jade"
+},
+"3k_main_penchang_capital": {
+"name": "Pengcheng",
+"q": 0.775,
+"r": 0.352,
+"cap": true,
+"icon": "city"
+},
+"3k_main_penchang_resource_1": {
+"name": "Luxian",
+"q": 0.778,
+"r": 0.307,
+"cap": false,
+"icon": "temple"
+},
+"3k_main_pingyuan_capital": {
+"name": "Pingyuan",
+"q": 0.773,
+"r": 0.177,
+"cap": true,
+"icon": "city"
+},
+"3k_main_pingyuan_resource_1": {
+"name": "Leling",
+"q": 0.813,
+"r": 0.163,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_poyang_capital": {
+"name": "Poyang",
+"q": 0.768,
+"r": 0.612,
+"cap": true,
+"icon": "city"
+},
+"3k_main_poyang_resource_1": {
+"name": "Haihun",
+"q": 0.697,
+"r": 0.603,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_poyang_resource_2": {
+"name": "Guangchang",
+"q": 0.785,
+"r": 0.565,
+"cap": false,
+"icon": "copper"
+},
+"3k_main_poyang_resource_3": {
+"name": "Lean",
+"q": 0.83,
+"r": 0.581,
+"cap": false,
+"icon": "craftsmen_weapon"
+},
+"3k_main_runan_capital": {
+"name": "Ruyin",
+"q": 0.686,
+"r": 0.449,
+"cap": true,
+"icon": "city"
+},
+"3k_main_runan_resource_1": {
+"name": "Pingyu",
+"q": 0.617,
+"r": 0.449,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_shangdang_capital": {
+"name": "Zhangzi",
+"q": 0.561,
+"r": 0.249,
+"cap": true,
+"icon": "city"
+},
+"3k_main_shangdang_resource_1": {
+"name": "Shexian",
+"q": 0.61,
+"r": 0.215,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_shangyong_capital": {
+"name": "Shangyong",
+"q": 0.455,
+"r": 0.394,
+"cap": true,
+"icon": "city"
+},
+"3k_main_shangyong_resource_1": {
+"name": "Xicheng",
+"q": 0.405,
+"r": 0.379,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_shangyong_resource_2": {
+"name": "Shanglian",
+"q": 0.41,
+"r": 0.44,
+"cap": false,
+"icon": "craftsmen_weapon"
+},
+"3k_main_shoufang_capital": {
+"name": "Heyin",
+"q": 0.408,
+"r": 0.05,
+"cap": true,
+"icon": "city"
+},
+"3k_main_shoufang_resource_1": {
+"name": "Pingding",
+"q": 0.42,
+"r": 0.117,
+"cap": false,
+"icon": "horses"
+},
+"3k_main_shoufang_resource_2": {
+"name": "Dacheng",
+"q": 0.351,
+"r": 0.085,
+"cap": false,
+"icon": "craftsmen_mounts"
+},
+"3k_main_shoufang_resource_3": {
+"name": "Sheyan",
+"q": 0.341,
+"r": 0.135,
+"cap": false,
+"icon": "salt"
+},
+"3k_main_taishan_capital": {
+"name": "Dongpingling",
+"q": 0.812,
+"r": 0.213,
+"cap": true,
+"icon": "city"
+},
+"3k_main_taishan_resource_1": {
+"name": "Lean",
+"q": 0.857,
+"r": 0.182,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_taiyuan_capital": {
+"name": "Jinyang",
+"q": 0.554,
+"r": 0.164,
+"cap": true,
+"icon": "city"
+},
+"3k_main_taiyuan_resource_1": {
+"name": "Jingxing",
+"q": 0.597,
+"r": 0.166,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_taiyuan_resource_2": {
+"name": "Jiexiu",
+"q": 0.541,
+"r": 0.204,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_tongan_capital": {
+"name": "Dong'an",
+"q": 0.857,
+"r": 0.778,
+"cap": true,
+"icon": "city"
+},
+"3k_main_tongan_resource_1": {
+"name": "Shashu",
+"q": 0.857,
+"r": 0.71,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_weijun_capital": {
+"name": "Ye",
+"q": 0.696,
+"r": 0.2,
+"cap": true,
+"icon": "city"
+},
+"3k_main_weijun_resource_1": {
+"name": "Gongcheng",
+"q": 0.661,
+"r": 0.238,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_wudu_capital": {
+"name": "Xiabian",
+"q": 0.267,
+"r": 0.318,
+"cap": true,
+"icon": "city"
+},
+"3k_main_wudu_resource_1": {
+"name": "Shanggui",
+"q": 0.298,
+"r": 0.278,
+"cap": false,
+"icon": "silk"
+},
+"3k_main_wudu_resource_2": {
+"name": "Yinping",
+"q": 0.234,
+"r": 0.345,
+"cap": false,
+"icon": "copper"
+},
+"3k_main_wuling_capital": {
+"name": "Qianling",
+"q": 0.424,
+"r": 0.601,
+"cap": true,
+"icon": "city"
+},
+"3k_main_wuling_resource_1": {
+"name": "Chongxian",
+"q": 0.444,
+"r": 0.552,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_wuling_resource_2": {
+"name": "Chancheng",
+"q": 0.43,
+"r": 0.671,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_wuwei_capital": {
+"name": "Guzang",
+"q": 0.112,
+"r": 0.146,
+"cap": true,
+"icon": "city"
+},
+"3k_main_wuwei_resource_1": {
+"name": "Xiutu",
+"q": 0.19,
+"r": 0.137,
+"cap": false,
+"icon": "horses"
+},
+"3k_main_wuwei_resource_2": {
+"name": "Lingzhou",
+"q": 0.266,
+"r": 0.11,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_xiangyang_capital": {
+"name": "Xiangyang",
+"q": 0.551,
+"r": 0.412,
+"cap": true,
+"icon": "city"
+},
+"3k_main_xiangyang_resource_1": {
+"name": "linju",
+"q": 0.508,
+"r": 0.444,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_xihe_capital": {
+"name": "Lishi",
+"q": 0.486,
+"r": 0.155,
+"cap": true,
+"icon": "city"
+},
+"3k_main_xihe_resource_1": {
+"name": "Mengmen",
+"q": 0.46,
+"r": 0.193,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_xindu_capital": {
+"name": "Shixin",
+"q": 0.879,
+"r": 0.538,
+"cap": true,
+"icon": "city"
+},
+"3k_main_xindu_resource_1": {
+"name": "Xin'an",
+"q": 0.866,
+"r": 0.565,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_xindu_resource_2": {
+"name": "Wuhu",
+"q": 0.812,
+"r": 0.518,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_yangzhou_capital": {
+"name": "Shouchun",
+"q": 0.8,
+"r": 0.435,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yangzhou_resource_1": {
+"name": "Fuli",
+"q": 0.795,
+"r": 0.397,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_yangzhou_resource_2": {
+"name": "Gushi",
+"q": 0.734,
+"r": 0.426,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_yangzhou_resource_3": {
+"name": "Juchao",
+"q": 0.82,
+"r": 0.468,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_yanmen_capital": {
+"name": "Yinguan",
+"q": 0.546,
+"r": 0.103,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yanmen_resource_1": {
+"name": "Fanzhi",
+"q": 0.632,
+"r": 0.092,
+"cap": false,
+"icon": "lumber"
+},
+"3k_main_yingchuan_capital": {
+"name": "Xuchang",
+"q": 0.659,
+"r": 0.321,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yingchuan_resource_1": {
+"name": "Chenliu",
+"q": 0.694,
+"r": 0.283,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_yizhou_island_capital": {
+"name": "Danshui",
+"q": 1.0,
+"r": 0.783,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yizhou_island_resource_1": {
+"name": "Chiqian",
+"q": 0.951,
+"r": 0.877,
+"cap": false,
+"icon": "fish"
+},
+"3k_main_youbeiping_capital": {
+"name": "Tuyin",
+"q": 0.81,
+"r": 0.078,
+"cap": true,
+"icon": "city"
+},
+"3k_main_youbeiping_resource_1": {
+"name": "Linyu",
+"q": 0.876,
+"r": 0.061,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_youzhou_capital": {
+"name": "Ji",
+"q": 0.756,
+"r": 0.067,
+"cap": true,
+"icon": "city"
+},
+"3k_main_youzhou_resource_1": {
+"name": "Junmi",
+"q": 0.813,
+"r": 0.047,
+"cap": false,
+"icon": "iron"
+},
+"3k_main_yu_capital": {
+"name": "Yangle",
+"q": 0.909,
+"r": 0.007,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yu_resource_1": {
+"name": "Liucheng",
+"q": 0.864,
+"r": 0.025,
+"cap": false,
+"icon": "tools"
+},
+"3k_main_yulin_capital": {
+"name": "Bushan",
+"q": 0.472,
+"r": 0.848,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yulin_resource_1": {
+"name": "Tanzhong",
+"q": 0.444,
+"r": 0.814,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_yulin_resource_2": {
+"name": "Guangyu",
+"q": 0.4,
+"r": 0.782,
+"cap": false,
+"icon": "spice"
+},
+"3k_main_yuzhang_capital": {
+"name": "Nanchang",
+"q": 0.731,
+"r": 0.65,
+"cap": true,
+"icon": "city"
+},
+"3k_main_yuzhang_resource_1": {
+"name": "Jianchang",
+"q": 0.686,
+"r": 0.657,
+"cap": false,
+"icon": "farms"
+},
+"3k_main_yuzhang_resource_2": {
+"name": "Geyang",
+"q": 0.788,
+"r": 0.646,
+"cap": false,
+"icon": "livestock"
+},
+"3k_main_zangke_capital": {
+"name": "Julan",
+"q": 0.348,
+"r": 0.681,
+"cap": true,
+"icon": "city"
+},
+"3k_main_zangke_resource_1": {
+"name": "Yelang",
+"q": 0.272,
+"r": 0.674,
+"cap": false,
+"icon": "tea"
+},
+"3k_main_zangke_resource_2": {
+"name": "Wulian",
+"q": 0.346,
+"r": 0.72,
+"cap": false,
+"icon": "trade_port"
+},
+"3k_main_zhongshan_capital": {
+"name": "Lunu",
+"q": 0.684,
+"r": 0.126,
+"cap": true,
+"icon": "city"
+},
+"3k_main_zhongshan_resource_1": {
+"name": "Changshan",
+"q": 0.634,
+"r": 0.13,
+"cap": false,
+"icon": "livestock"
+}
+}

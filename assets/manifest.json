@@ -1,6 +1,22 @@
 {
-  "version": 1,
+  "version": 2,
+  "policy": {
+    "activeRoots": ["assets/models", "assets/textures"],
+    "archiveRoot": "assets/archive",
+    "rule": "Only assets under activeRoots are approved for new runtime use. Do not use archived assets without explicit user approval."
+  },
   "sources": [
+    {
+      "name": "Quaternius Ultimate Platformer Pack",
+      "url": "https://drive.google.com/drive/folders/1h7sztlZyavWla-JDk3jp6KiWDdMh08yd",
+      "license": "CC0 1.0 Universal / Public Domain Dedication",
+      "licensePath": "assets/licenses/quaternius_ultimate-platformer-pack-cc0.txt"
+    },
+    {
+      "name": "KayKit Medieval Hexagon Pack",
+      "url": "https://kaylousberg.itch.io/kaykit-medieval-hexagon",
+      "license": "CC0 1.0 Universal"
+    },
     {
       "name": "Kenney Nature Kit",
       "url": "https://kenney.nl/assets/nature-kit",
@@ -8,129 +24,128 @@
       "licensePath": "assets/licenses/kenney_nature-kit-license.txt"
     },
     {
-      "name": "Kenney City Kit Roads",
-      "url": "https://kenney.nl/assets/city-kit-roads",
-      "license": "CC0 1.0 Universal",
-      "licensePath": "assets/licenses/kenney_city-kit-roads-license.txt"
+      "name": "Quaternius / Poly Pizza CC0 Props",
+      "url": "https://poly.pizza",
+      "license": "CC0 / Public Domain"
+    },
+    {
+      "name": "User-curated Sketchfab mountain assets",
+      "url": "https://sketchfab.com",
+      "license": "Verify per model before shipping"
+    },
+    {
+      "name": "Generated terrain and water SVG textures",
+      "license": "Project generated"
     }
   ],
   "models": {
-    "treePine": {
-      "path": "assets/models/nature/tree_cone.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["mountains", "steppes", "capital"]
-    },
-    "treePineDark": {
-      "path": "assets/models/nature/tree_cone_dark.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["mountains", "steppes", "capital"]
-    },
-    "treeBroadleaf": {
-      "path": "assets/models/nature/tree_default.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["plains", "riverlands", "capital"]
-    },
-    "treeBlock": {
-      "path": "assets/models/nature/tree_blocks.glb",
-      "category": "nature",
-      "scale": 0.07,
-      "biomes": ["plains", "coastal", "riverlands"]
-    },
-    "treeFat": {
-      "path": "assets/models/nature/tree_fat.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["tropical", "coastal"]
-    },
-    "bamboo": {
-      "path": "assets/models/nature/crops_bambooStageB.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["tropical", "riverlands"]
-    },
-    "brush": {
-      "path": "assets/models/nature/plant_bushLarge.glb",
-      "category": "nature",
-      "scale": 0.075,
-      "biomes": ["plains", "riverlands", "coastal", "tropical"]
-    },
-    "grassLarge": {
-      "path": "assets/models/nature/grass_large.glb",
-      "category": "nature",
-      "scale": 0.08,
-      "biomes": ["plains", "riverlands", "steppes"]
-    },
-    "mountainTallA": {
-      "path": "assets/models/nature/rock_tallA.glb",
+    "drive_mountain_group_1": {
+      "path": "assets/models/props/drive-strategy-kit/glTF/Mountain_Group_1.gltf",
       "category": "mountain",
-      "scale": 0.58
+      "source": "Quaternius Ultimate Platformer Pack"
     },
-    "mountainTallB": {
-      "path": "assets/models/nature/rock_tallB.glb",
+    "drive_mountain_group_2": {
+      "path": "assets/models/props/drive-strategy-kit/glTF/Mountain_Group_2.gltf",
       "category": "mountain",
-      "scale": 0.62
+      "source": "Quaternius Ultimate Platformer Pack"
     },
-    "mountainLargeA": {
-      "path": "assets/models/nature/rock_largeA.glb",
+    "drive_mountain_single": {
+      "path": "assets/models/props/drive-strategy-kit/glTF/Mountain_Single.gltf",
       "category": "mountain",
-      "scale": 0.72
+      "source": "Quaternius Ultimate Platformer Pack"
     },
-    "mountainCliffLarge": {
-      "path": "assets/models/nature/cliff_large_rock.glb",
+    "drive_mountain_large_single": {
+      "path": "assets/models/props/drive-strategy-kit/glTF/MountainLarge_Single.gltf",
       "category": "mountain",
-      "scale": 0.62
+      "source": "Quaternius Ultimate Platformer Pack"
     },
-    "mountainCliff": {
-      "path": "assets/models/nature/cliff_rock.glb",
+    "prop_low_poly_mountain": {
+      "path": "assets/models/props/mountains/low_poly_mountain.glb",
       "category": "mountain",
-      "scale": 0.64
+      "source": "User-curated Sketchfab mountain assets"
     },
-    "riverStraight": {
+    "prop_mountain_a": {
+      "path": "assets/models/props/mountains/mountain_a.glb",
+      "category": "mountain",
+      "source": "Quaternius / Poly Pizza CC0 Props"
+    },
+    "prop_rocks": {
+      "path": "assets/models/props/mountains/rocks.glb",
+      "category": "mountain",
+      "source": "User-curated Sketchfab mountain assets"
+    },
+    "prop_rocky_desert": {
+      "path": "assets/models/props/mountains/rocky_desert.glb",
+      "category": "mountain",
+      "source": "User-curated Sketchfab mountain assets"
+    },
+    "prop_rough_mountaintop_landscape": {
+      "path": "assets/models/props/mountains/rough_mountaintop_landscape.glb",
+      "category": "mountain",
+      "source": "User-curated Sketchfab mountain assets"
+    },
+    "prop_mountain_road": {
+      "path": "assets/models/props/mountains/mountain_road.glb",
+      "category": "mountain",
+      "source": "User-curated Sketchfab mountain assets"
+    },
+    "ground_river_straight": {
       "path": "assets/models/nature/ground_riverStraight.glb",
-      "category": "water",
-      "scale": 0.16
+      "category": "river",
+      "source": "Kenney Nature Kit"
     },
-    "riverBend": {
+    "ground_river_bend": {
       "path": "assets/models/nature/ground_riverBend.glb",
-      "category": "water",
-      "scale": 0.16
+      "category": "river",
+      "source": "Kenney Nature Kit"
     },
-    "roadStraight": {
-      "path": "assets/models/roads/road-straight.glb",
-      "category": "road",
-      "scale": 0.16
+    "prop_pine_trees": {
+      "path": "assets/models/props/trees/pine_trees.glb",
+      "category": "tree",
+      "source": "Quaternius / Poly Pizza CC0 Props"
     },
-    "roadBend": {
-      "path": "assets/models/roads/road-bend.glb",
-      "category": "road",
-      "scale": 0.16
+    "trees_A_large": {
+      "path": "assets/models/decoration/nature/trees_A_large.gltf",
+      "category": "tree",
+      "source": "KayKit Medieval Hexagon Pack"
     },
-    "roadBridge": {
-      "path": "assets/models/roads/road-bridge.glb",
-      "category": "road",
-      "scale": 0.18
+    "trees_A_medium": {
+      "path": "assets/models/decoration/nature/trees_A_medium.gltf",
+      "category": "tree",
+      "source": "KayKit Medieval Hexagon Pack"
     },
-    "bridgePillar": {
-      "path": "assets/models/roads/bridge-pillar.glb",
-      "category": "road",
-      "scale": 0.16
+    "trees_A_small": {
+      "path": "assets/models/decoration/nature/trees_A_small.gltf",
+      "category": "tree",
+      "source": "KayKit Medieval Hexagon Pack"
+    },
+    "drive_pine_tree": {
+      "path": "assets/models/props/drive-strategy-kit/glTF/Resource_PineTree.gltf",
+      "category": "tree",
+      "source": "Quaternius Ultimate Platformer Pack"
+    },
+    "tree_single_A": {
+      "path": "assets/models/decoration/nature/tree_single_A.gltf",
+      "category": "tree",
+      "source": "KayKit Medieval Hexagon Pack"
+    },
+    "tree_single_B": {
+      "path": "assets/models/decoration/nature/tree_single_B.gltf",
+      "category": "tree",
+      "source": "KayKit Medieval Hexagon Pack"
     }
   },
   "textures": {
-    "grass": { "path": "assets/textures/terrain/grass.svg", "repeat": [10, 10] },
-    "grassDark": { "path": "assets/textures/terrain/grass_dark.svg", "repeat": [9, 9] },
-    "dirt": { "path": "assets/textures/terrain/dirt.svg", "repeat": [8, 8] },
-    "rock": { "path": "assets/textures/terrain/rock.svg", "repeat": [7, 7] },
-    "snow": { "path": "assets/textures/terrain/snow.svg", "repeat": [11, 11] },
-    "sand": { "path": "assets/textures/terrain/sand.svg", "repeat": [10, 10] },
-    "forest": { "path": "assets/textures/terrain/forest.svg", "repeat": [8, 8] },
-    "mud": { "path": "assets/textures/terrain/mud.svg", "repeat": [7, 7] },
-    "shore": { "path": "assets/textures/terrain/shore.svg", "repeat": [12, 3] },
-    "waterBase": { "path": "assets/textures/water/water_base.svg", "repeat": [12, 12] },
-    "waterNoise": { "path": "assets/textures/water/water_noise.svg", "repeat": [16, 16] },
-    "roadColorMap": { "path": "assets/models/roads/colormap.png", "repeat": [1, 1] }
+    "grass": { "path": "assets/textures/terrain/grass.svg", "category": "terrain" },
+    "grassDark": { "path": "assets/textures/terrain/grass_dark.svg", "category": "terrain" },
+    "dirt": { "path": "assets/textures/terrain/dirt.svg", "category": "terrain" },
+    "rock": { "path": "assets/textures/terrain/rock.svg", "category": "terrain" },
+    "snow": { "path": "assets/textures/terrain/snow.svg", "category": "terrain" },
+    "sand": { "path": "assets/textures/terrain/sand.svg", "category": "terrain" },
+    "forest": { "path": "assets/textures/terrain/forest.svg", "category": "terrain" },
+    "mud": { "path": "assets/textures/terrain/mud.svg", "category": "terrain" },
+    "shore": { "path": "assets/textures/terrain/shore.svg", "category": "terrain" },
+    "waterBase": { "path": "assets/textures/water/water_base.svg", "category": "water" },
+    "waterNoise": { "path": "assets/textures/water/water_noise.svg", "category": "water" }
   }
 }

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>GLB Inspector</title>
+  <style>html,body{margin:0;height:100%;background:#7a7f86}#c{display:block}</style>
+</head>
+<body>
+  <canvas id="c"></canvas>
+  <script type="module">
+    import * as THREE from 'three';
+    import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+
+    const W = 900, H = 700;
+    const canvas = document.getElementById('c');
+    const renderer = new THREE.WebGLRenderer({ canvas, antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(W, H);
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x7a7f86);
+    scene.add(new THREE.AmbientLight(0xffffff, 0.9));
+    const d1 = new THREE.DirectionalLight(0xffffff, 1.4); d1.position.set(5, 8, 6); scene.add(d1);
+    const d2 = new THREE.DirectionalLight(0xffffff, 0.6); d2.position.set(-6, 4, -5); scene.add(d2);
+    scene.add(new THREE.HemisphereLight(0xffffff, 0x555555, 0.5));
+    // ground grid for scale reference
+    const grid = new THREE.GridHelper(20, 20, 0x222222, 0x444444); scene.add(grid);
+
+    const camera = new THREE.PerspectiveCamera(40, W / H, 0.01, 5000);
+    let radius = 5, target = new THREE.Vector3();
+
+    function frame(az = 35, el = 22, rad = radius, ty = target.y) {
+      const a = az * Math.PI / 180, e = el * Math.PI / 180;
+      camera.position.set(
+        target.x + rad * Math.cos(e) * Math.sin(a),
+        ty + rad * Math.sin(e),
+        target.z + rad * Math.cos(e) * Math.cos(a)
+      );
+      camera.lookAt(target.x, ty, target.z);
+      renderer.render(scene, camera);
+    }
+
+    window.__READY = false;
+    window.__INFO = {};
+    window.__shot = (az = 35, el = 22, rad, ty) => { frame(az, el, rad ?? radius, ty ?? target.y); return renderer.domElement.toDataURL('image/png'); };
+
+    const params = new URLSearchParams(location.search);
+    const url = params.get('model');
+    new GLTFLoader().load(url, (gltf) => {
+      const model = gltf.scene;
+      const box0 = new THREE.Box3().setFromObject(model);
+      const size0 = box0.getSize(new THREE.Vector3());
+      const maxDim = Math.max(size0.x, size0.y, size0.z) || 1;
+      const s = 10 / maxDim;                 // largest dim → 10 units
+      model.scale.setScalar(s);
+      scene.add(model);
+      model.updateMatrixWorld(true);
+      // recompute AFTER scaling, then center the scaled model at origin
+      const box = new THREE.Box3().setFromObject(model);
+      const size = box.getSize(new THREE.Vector3());
+      const center = box.getCenter(new THREE.Vector3());
+      model.position.sub(center);
+      model.position.y += size.y / 2;        // sit on the grid (y=0)
+      target.set(0, size.y * 0.35, 0);
+      radius = 14;
+      window.__INFO = {
+        sizeRaw: size0.toArray().map(n => +n.toFixed(2)),
+        scaledSize: size.toArray().map(n => +n.toFixed(2)),
+        appliedScale: +s.toFixed(4),
+      };
+      frame();
+      window.__READY = true;
+    }, undefined, (err) => { window.__ERR = String(err); window.__READY = true; });
+  </script>
+</body>
+</html>
