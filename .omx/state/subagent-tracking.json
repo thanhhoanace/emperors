@@ -23,6 +23,638 @@
           "turn_count": 15
         }
       }
+    },
+    "019ed0e8-a373-7d62-9c15-739a3d322e25": {
+      "session_id": "019ed0e8-a373-7d62-9c15-739a3d322e25",
+      "leader_thread_id": "019ed0e8-a373-7d62-9c15-739a3d322e25",
+      "updated_at": "2026-06-16T15:36:46.495Z",
+      "threads": {
+        "019ed0e8-a373-7d62-9c15-739a3d322e25": {
+          "thread_id": "019ed0e8-a373-7d62-9c15-739a3d322e25",
+          "kind": "leader",
+          "first_seen_at": "2026-06-16T14:52:56.750Z",
+          "last_seen_at": "2026-06-16T14:52:56.750Z",
+          "last_turn_id": "019ed0e8-a6ca-7351-80f0-7f9a35e19cd0",
+          "turn_count": 1
+        },
+        "019ed113-0548-7de1-bfb3-ad2c57e0d19b": {
+          "thread_id": "019ed113-0548-7de1-bfb3-ad2c57e0d19b",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-16T15:36:46.495Z",
+          "last_seen_at": "2026-06-16T15:36:46.495Z",
+          "last_turn_id": "019ed113-0c71-76f1-aec8-1f4b3dca4d7f",
+          "turn_count": 1
+        }
+      }
+    },
+    "019ed113-1b70-7ec0-8206-b764e5349c9b": {
+      "session_id": "019ed113-1b70-7ec0-8206-b764e5349c9b",
+      "leader_thread_id": "019ed113-1b70-7ec0-8206-b764e5349c9b",
+      "updated_at": "2026-06-16T16:06:57.559Z",
+      "threads": {
+        "019ed113-1b70-7ec0-8206-b764e5349c9b": {
+          "thread_id": "019ed113-1b70-7ec0-8206-b764e5349c9b",
+          "kind": "leader",
+          "first_seen_at": "2026-06-16T15:40:16.726Z",
+          "last_seen_at": "2026-06-16T15:40:16.726Z",
+          "last_turn_id": "019ed115-adad-7b20-9a11-4b4125c53e9f",
+          "turn_count": 1
+        },
+        "019ed111-2e58-7911-9c75-69f786fc2fbf": {
+          "thread_id": "019ed111-2e58-7911-9c75-69f786fc2fbf",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-16T15:53:08.146Z",
+          "last_seen_at": "2026-06-16T16:06:57.559Z",
+          "last_turn_id": "019ed127-dc87-7292-8420-afba5630e937",
+          "turn_count": 3
+        }
+      }
+    },
+    "019ed12f-7469-7e01-8ca3-52df47a86188": {
+      "session_id": "019ed12f-7469-7e01-8ca3-52df47a86188",
+      "leader_thread_id": "019ed12f-7469-7e01-8ca3-52df47a86188",
+      "updated_at": "2026-06-16T16:46:34.883Z",
+      "threads": {
+        "019ed12f-7469-7e01-8ca3-52df47a86188": {
+          "thread_id": "019ed12f-7469-7e01-8ca3-52df47a86188",
+          "kind": "leader",
+          "first_seen_at": "2026-06-16T16:30:22.921Z",
+          "last_seen_at": "2026-06-16T16:46:34.883Z",
+          "last_turn_id": "019ed14a-5d45-7680-8456-1a80c7b55ae6",
+          "turn_count": 3
+        }
+      }
+    },
+    "019edf65-9f8e-7832-8b27-a94862099803": {
+      "session_id": "019edf65-9f8e-7832-8b27-a94862099803",
+      "leader_thread_id": "019edf65-a3f6-7b10-b206-89b3bb79afdb",
+      "updated_at": "2026-06-19T10:24:34.591Z",
+      "threads": {
+        "019edf65-a3f6-7b10-b206-89b3bb79afdb": {
+          "thread_id": "019edf65-a3f6-7b10-b206-89b3bb79afdb",
+          "kind": "leader",
+          "first_seen_at": "2026-06-19T10:21:19.666Z",
+          "last_seen_at": "2026-06-19T10:21:19.666Z",
+          "last_turn_id": "019edf65-a486-74f2-8222-a3836e9b2c83",
+          "turn_count": 1
+        },
+        "019edf65-a8b1-7d32-8737-d1b87912a97f": {
+          "thread_id": "019edf65-a8b1-7d32-8737-d1b87912a97f",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-19T10:23:36.289Z",
+          "last_seen_at": "2026-06-19T10:23:36.289Z",
+          "last_turn_id": "019edf65-a943-7851-b58e-9b9eade341a9",
+          "turn_count": 1
+        },
+        "019edf65-9f8e-7832-8b27-a94862099803": {
+          "thread_id": "019edf65-9f8e-7832-8b27-a94862099803",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-19T10:24:34.591Z",
+          "last_seen_at": "2026-06-19T10:24:34.591Z",
+          "last_turn_id": "019edf65-a408-7222-882d-94ff14e82d94",
+          "turn_count": 1
+        }
+      }
+    },
+    "019ee11b-5df4-79e1-bb47-b93d5e062504": {
+      "session_id": "019ee11b-5df4-79e1-bb47-b93d5e062504",
+      "leader_thread_id": "019ee11b-5f8f-7991-b408-d357d17ddcaa",
+      "updated_at": "2026-06-24T16:43:53.324Z",
+      "threads": {
+        "019ee11b-5f8f-7991-b408-d357d17ddcaa": {
+          "thread_id": "019ee11b-5f8f-7991-b408-d357d17ddcaa",
+          "kind": "leader",
+          "first_seen_at": "2026-06-19T18:19:26.923Z",
+          "last_seen_at": "2026-06-19T18:19:26.923Z",
+          "last_turn_id": "019ee11b-605b-7351-96f8-3d942ccd3f7b",
+          "turn_count": 1
+        },
+        "019ee11b-5df4-79e1-bb47-b93d5e062504": {
+          "thread_id": "019ee11b-5df4-79e1-bb47-b93d5e062504",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-19T18:47:12.559Z",
+          "last_seen_at": "2026-06-24T16:43:53.324Z",
+          "last_turn_id": "019efa7e-01b8-7d71-93be-5aa8d917a086",
+          "turn_count": 12
+        },
+        "019efa48-8946-70e0-9ad4-e71eb31b4f38": {
+          "thread_id": "019efa48-8946-70e0-9ad4-e71eb31b4f38",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-24T15:40:57.216Z",
+          "last_seen_at": "2026-06-24T15:40:57.216Z",
+          "last_turn_id": "019efa48-89d1-7602-a716-a3d815d76a9d",
+          "turn_count": 1
+        }
+      }
+    },
+    "019ee3fc-ffab-7d41-b500-268086e649d6": {
+      "session_id": "019ee3fc-ffab-7d41-b500-268086e649d6",
+      "leader_thread_id": "019ee3fd-0c3b-7301-a3b6-0ba4283dbea6",
+      "updated_at": "2026-06-20T09:18:53.065Z",
+      "threads": {
+        "019ee3fd-0c3b-7301-a3b6-0ba4283dbea6": {
+          "thread_id": "019ee3fd-0c3b-7301-a3b6-0ba4283dbea6",
+          "kind": "leader",
+          "first_seen_at": "2026-06-20T07:45:12.893Z",
+          "last_seen_at": "2026-06-20T07:45:12.893Z",
+          "last_turn_id": "019ee3fd-1021-7993-a708-81ce9be5ec2c",
+          "turn_count": 1
+        },
+        "019ee3fc-ffab-7d41-b500-268086e649d6": {
+          "thread_id": "019ee3fc-ffab-7d41-b500-268086e649d6",
+          "kind": "subagent",
+          "first_seen_at": "2026-06-20T08:02:12.933Z",
+          "last_seen_at": "2026-06-20T09:18:53.065Z",
+          "last_turn_id": "019ee432-d788-74c0-b929-f1227224e8e4",
+          "turn_count": 2
+        }
+      }
+    },
+    "019ee4b2-0edd-79e3-9ed6-1d25bc58f398": {
+      "session_id": "019ee4b2-0edd-79e3-9ed6-1d25bc58f398",
+      "leader_thread_id": "019ee4b2-0edd-79e3-9ed6-1d25bc58f398",
+      "updated_at": "2026-06-20T11:04:45.792Z",
+      "threads": {
+        "019ee4b2-0edd-79e3-9ed6-1d25bc58f398": {
+          "thread_id": "019ee4b2-0edd-79e3-9ed6-1d25bc58f398",
+          "kind": "leader",
+          "first_seen_at": "2026-06-20T11:04:45.792Z",
+          "last_seen_at": "2026-06-20T11:04:45.792Z",
+          "last_turn_id": "019ee4b2-0f7f-7b72-8978-938d102d1229",
+          "turn_count": 1
+        }
+      }
+    },
+    "019ef3e5-6833-7152-9237-0f1ddf29db6c": {
+      "session_id": "019ef3e5-6833-7152-9237-0f1ddf29db6c",
+      "leader_thread_id": "019ef3e5-6833-7152-9237-0f1ddf29db6c",
+      "updated_at": "2026-06-23T09:55:11.779Z",
+      "threads": {
+        "019ef3e5-6833-7152-9237-0f1ddf29db6c": {
+          "thread_id": "019ef3e5-6833-7152-9237-0f1ddf29db6c",
+          "kind": "leader",
+          "first_seen_at": "2026-06-23T09:55:11.779Z",
+          "last_seen_at": "2026-06-23T09:55:11.779Z",
+          "last_turn_id": "019ef3e5-68ae-7193-8da5-0d96ac92bd3b",
+          "turn_count": 1
+        }
+      }
+    },
+    "019ef50d-7bde-7ea2-9c82-622b64e0fd2f": {
+      "session_id": "019ef50d-7bde-7ea2-9c82-622b64e0fd2f",
+      "leader_thread_id": "019ef50d-7bde-7ea2-9c82-622b64e0fd2f",
+      "updated_at": "2026-06-23T15:18:15.843Z",
+      "threads": {
+        "019ef50d-7bde-7ea2-9c82-622b64e0fd2f": {
+          "thread_id": "019ef50d-7bde-7ea2-9c82-622b64e0fd2f",
+          "kind": "leader",
+          "first_seen_at": "2026-06-23T15:18:15.843Z",
+          "last_seen_at": "2026-06-23T15:18:15.843Z",
+          "last_turn_id": "019ef50d-7cb2-7522-b064-adcf9ef2afa3",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f023c-a423-7552-8ffe-b0521c8f6940": {
+      "session_id": "019f023c-a423-7552-8ffe-b0521c8f6940",
+      "leader_thread_id": "019f023c-a423-7552-8ffe-b0521c8f6940",
+      "updated_at": "2026-06-26T04:45:01.974Z",
+      "threads": {
+        "019f023c-a423-7552-8ffe-b0521c8f6940": {
+          "thread_id": "019f023c-a423-7552-8ffe-b0521c8f6940",
+          "kind": "leader",
+          "first_seen_at": "2026-06-26T04:45:01.974Z",
+          "last_seen_at": "2026-06-26T04:45:01.974Z",
+          "last_turn_id": "019f023c-a4a0-7ba2-bc3c-68ceca589106",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f039a-1b0e-7421-90ee-1a1bd3c86fbb": {
+      "session_id": "019f039a-1b0e-7421-90ee-1a1bd3c86fbb",
+      "leader_thread_id": "019f039a-1b0e-7421-90ee-1a1bd3c86fbb",
+      "updated_at": "2026-06-26T11:06:13.630Z",
+      "threads": {
+        "019f039a-1b0e-7421-90ee-1a1bd3c86fbb": {
+          "thread_id": "019f039a-1b0e-7421-90ee-1a1bd3c86fbb",
+          "kind": "leader",
+          "first_seen_at": "2026-06-26T11:06:13.630Z",
+          "last_seen_at": "2026-06-26T11:06:13.630Z",
+          "last_turn_id": "019f039a-1c00-7070-9ea7-2b50ffa554ad",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f2211-c1c0-7171-be93-0eb723212691": {
+      "session_id": "019f2211-c1c0-7171-be93-0eb723212691",
+      "leader_thread_id": "019f2211-b8f3-7f40-afe2-8170e9b0af72",
+      "updated_at": "2026-07-02T09:04:21.460Z",
+      "threads": {
+        "019f2211-b8f3-7f40-afe2-8170e9b0af72": {
+          "thread_id": "019f2211-b8f3-7f40-afe2-8170e9b0af72",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T09:04:21.460Z",
+          "last_seen_at": "2026-07-02T09:04:21.460Z",
+          "last_turn_id": "019f2211-bb4c-71c2-b2c9-873003f9549a",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f2228-7799-7cf1-aa07-9be495e0a186": {
+      "session_id": "019f2228-7799-7cf1-aa07-9be495e0a186",
+      "leader_thread_id": "019f2228-b72a-7750-a25f-9342b648f966",
+      "updated_at": "2026-07-02T09:29:23.788Z",
+      "threads": {
+        "019f2228-b72a-7750-a25f-9342b648f966": {
+          "thread_id": "019f2228-b72a-7750-a25f-9342b648f966",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T09:29:23.788Z",
+          "last_seen_at": "2026-07-02T09:29:23.788Z",
+          "last_turn_id": "019f2228-b9e2-7fc0-9ebb-d36b8cb5b802",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f2254-e2f5-7893-9f18-b4d8572786ba": {
+      "session_id": "019f2254-e2f5-7893-9f18-b4d8572786ba",
+      "leader_thread_id": "019f2254-e5b6-7672-ab46-ed0bc15a9e6c",
+      "updated_at": "2026-07-02T11:13:10.225Z",
+      "threads": {
+        "019f2254-e5b6-7672-ab46-ed0bc15a9e6c": {
+          "thread_id": "019f2254-e5b6-7672-ab46-ed0bc15a9e6c",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T10:17:40.739Z",
+          "last_seen_at": "2026-07-02T10:17:40.739Z",
+          "last_turn_id": "019f2254-e835-7500-b5ee-a92b5c9b316f",
+          "turn_count": 1
+        },
+        "019f2259-19fb-7e12-af88-2cffeee42b2e": {
+          "thread_id": "019f2259-19fb-7e12-af88-2cffeee42b2e",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T10:22:13.018Z",
+          "last_seen_at": "2026-07-02T10:22:13.018Z",
+          "last_turn_id": "019f2259-1c8e-7fe2-94e9-60073efc0128",
+          "turn_count": 1
+        },
+        "019f225a-af28-7f82-a2d5-855ae521f9a3": {
+          "thread_id": "019f225a-af28-7f82-a2d5-855ae521f9a3",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T10:24:04.507Z",
+          "last_seen_at": "2026-07-02T10:24:04.507Z",
+          "last_turn_id": "019f225a-b1dc-7ba1-b0c3-80c9a8164f34",
+          "turn_count": 1
+        },
+        "019f225a-8a81-7663-9c77-1dd3e46e7c2c": {
+          "thread_id": "019f225a-8a81-7663-9c77-1dd3e46e7c2c",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T10:24:50.667Z",
+          "last_seen_at": "2026-07-02T10:24:50.667Z",
+          "last_turn_id": "019f225a-8e0a-7040-b6da-5a79585b9ff8",
+          "turn_count": 1
+        },
+        "019f2254-e2f5-7893-9f18-b4d8572786ba": {
+          "thread_id": "019f2254-e2f5-7893-9f18-b4d8572786ba",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T10:25:33.545Z",
+          "last_seen_at": "2026-07-02T11:13:10.225Z",
+          "last_turn_id": "019f227c-f1ad-7f82-939b-7439b4db41ca",
+          "turn_count": 3
+        },
+        "019f227e-5b36-7461-b296-c77b08e65cd3": {
+          "thread_id": "019f227e-5b36-7461-b296-c77b08e65cd3",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:02:56.224Z",
+          "last_seen_at": "2026-07-02T11:02:56.224Z",
+          "last_turn_id": "019f227e-5dee-7ea3-8066-a89a5e19f61b",
+          "turn_count": 1
+        },
+        "019f227e-2336-7451-bb25-47a3c53f0c9f": {
+          "thread_id": "019f227e-2336-7451-bb25-47a3c53f0c9f",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:03:45.357Z",
+          "last_seen_at": "2026-07-02T11:03:45.357Z",
+          "last_turn_id": "019f227e-25df-7560-a9bf-fdf219fe3d22",
+          "turn_count": 1
+        },
+        "019f227e-2cdf-79c1-8ff7-312cbbb59b89": {
+          "thread_id": "019f227e-2cdf-79c1-8ff7-312cbbb59b89",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:05:32.822Z",
+          "last_seen_at": "2026-07-02T11:05:32.822Z",
+          "last_turn_id": "019f227e-2edd-7fd2-8eb5-1e442efac5fb",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f2292-3ad1-7c20-a7a2-3770ae54d27e": {
+      "session_id": "019f2292-3ad1-7c20-a7a2-3770ae54d27e",
+      "leader_thread_id": "019f2292-a143-7ef0-9b5c-3f84aeb35770",
+      "updated_at": "2026-07-02T17:57:47.514Z",
+      "threads": {
+        "019f2292-a143-7ef0-9b5c-3f84aeb35770": {
+          "thread_id": "019f2292-a143-7ef0-9b5c-3f84aeb35770",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T11:25:04.465Z",
+          "last_seen_at": "2026-07-02T11:25:04.465Z",
+          "last_turn_id": "019f2292-a3f8-7ce0-a580-1db7b8f66ce3",
+          "turn_count": 1
+        },
+        "019f2297-6205-7001-ae71-28b79b0c61cc": {
+          "thread_id": "019f2297-6205-7001-ae71-28b79b0c61cc",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:30:15.280Z",
+          "last_seen_at": "2026-07-02T11:30:15.280Z",
+          "last_turn_id": "019f2297-64fe-72e0-bde9-df0d6cf4d163",
+          "turn_count": 1
+        },
+        "019f2297-4564-7773-9aa4-e9f3bbe16f25": {
+          "thread_id": "019f2297-4564-7773-9aa4-e9f3bbe16f25",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:31:05.396Z",
+          "last_seen_at": "2026-07-02T11:31:05.396Z",
+          "last_turn_id": "019f2297-488b-7a12-8e8d-83f21b651580",
+          "turn_count": 1
+        },
+        "019f2299-cc94-7c52-bb1e-54be6d8065f0": {
+          "thread_id": "019f2299-cc94-7c52-bb1e-54be6d8065f0",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:32:52.273Z",
+          "last_seen_at": "2026-07-02T11:32:52.273Z",
+          "last_turn_id": "019f2299-cfaf-7e31-8234-abdc79c42706",
+          "turn_count": 1
+        },
+        "019f2299-acd4-7f01-a581-21936e68f5b8": {
+          "thread_id": "019f2299-acd4-7f01-a581-21936e68f5b8",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:33:44.600Z",
+          "last_seen_at": "2026-07-02T11:33:44.600Z",
+          "last_turn_id": "019f2299-b004-7223-857b-008b5bb87fb8",
+          "turn_count": 1
+        },
+        "019f2292-3ad1-7c20-a7a2-3770ae54d27e": {
+          "thread_id": "019f2292-3ad1-7c20-a7a2-3770ae54d27e",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:35:01.001Z",
+          "last_seen_at": "2026-07-02T11:35:01.001Z",
+          "last_turn_id": "019f2292-a19d-7851-bb8c-dbcc618495d7",
+          "turn_count": 1
+        },
+        "019f23f3-db65-7810-a6bf-bc84a8ee1001": {
+          "thread_id": "019f23f3-db65-7810-a6bf-bc84a8ee1001",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:50:53.337Z",
+          "last_seen_at": "2026-07-02T17:50:53.337Z",
+          "last_turn_id": "019f23f3-dcfa-7483-a459-f785a4397dec",
+          "turn_count": 1
+        },
+        "019f23f3-b98d-7610-b355-af688df60eeb": {
+          "thread_id": "019f23f3-b98d-7610-b355-af688df60eeb",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:52:31.519Z",
+          "last_seen_at": "2026-07-02T17:52:31.519Z",
+          "last_turn_id": "019f23f3-bc32-7850-891c-d2631e6d6078",
+          "turn_count": 1
+        },
+        "019f23f6-281f-7f82-b3d3-789d3e00e4d5": {
+          "thread_id": "019f23f6-281f-7f82-b3d3-789d3e00e4d5",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:53:28.112Z",
+          "last_seen_at": "2026-07-02T17:53:28.112Z",
+          "last_turn_id": "019f23f6-2974-7362-93fe-82f71608ee79",
+          "turn_count": 1
+        },
+        "019f23f7-ff14-7592-b90d-90306e010558": {
+          "thread_id": "019f23f7-ff14-7592-b90d-90306e010558",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:55:25.670Z",
+          "last_seen_at": "2026-07-02T17:55:25.670Z",
+          "last_turn_id": "019f23f8-006f-75c3-b4a2-c187d2b5d241",
+          "turn_count": 1
+        },
+        "019f23f7-e0ce-7853-9e5b-83b5eff48be2": {
+          "thread_id": "019f23f7-e0ce-7853-9e5b-83b5eff48be2",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:56:32.361Z",
+          "last_seen_at": "2026-07-02T17:56:32.361Z",
+          "last_turn_id": "019f23f7-e2a4-74b1-8dd3-be808e79160e",
+          "turn_count": 1
+        },
+        "019f23fa-20e9-7d53-8003-bf0f713fd418": {
+          "thread_id": "019f23fa-20e9-7d53-8003-bf0f713fd418",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:57:47.514Z",
+          "last_seen_at": "2026-07-02T17:57:47.514Z",
+          "last_turn_id": "019f23fa-223e-7ac1-9f92-1ebf4f7bbc31",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f229d-42c0-72f2-9c24-7bba03f6a64d": {
+      "session_id": "019f229d-42c0-72f2-9c24-7bba03f6a64d",
+      "leader_thread_id": "019f229d-42c0-72f2-9c24-7bba03f6a64d",
+      "updated_at": "2026-07-02T11:45:49.246Z",
+      "threads": {
+        "019f229d-42c0-72f2-9c24-7bba03f6a64d": {
+          "thread_id": "019f229d-42c0-72f2-9c24-7bba03f6a64d",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T11:37:06.971Z",
+          "last_seen_at": "2026-07-02T11:44:54.135Z",
+          "last_turn_id": "019f22a4-45cc-7ae0-87b0-e530574cc16b",
+          "turn_count": 3
+        },
+        "019f2292-3ad1-7c20-a7a2-3770ae54d27e": {
+          "thread_id": "019f2292-3ad1-7c20-a7a2-3770ae54d27e",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T11:45:49.246Z",
+          "last_seen_at": "2026-07-02T11:45:49.246Z",
+          "last_turn_id": "019f22a4-c9b7-7a80-a227-9ce6ffa4d2cd",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f23c9-f471-7531-84aa-0ab4462f09f8": {
+      "session_id": "019f23c9-f471-7531-84aa-0ab4462f09f8",
+      "leader_thread_id": "019f23c9-f471-7531-84aa-0ab4462f09f8",
+      "updated_at": "2026-07-02T17:08:52.674Z",
+      "threads": {
+        "019f23c9-f471-7531-84aa-0ab4462f09f8": {
+          "thread_id": "019f23c9-f471-7531-84aa-0ab4462f09f8",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T17:05:51.294Z",
+          "last_seen_at": "2026-07-02T17:05:51.294Z",
+          "last_turn_id": "019f23c9-f6f2-7512-929d-450ed50c9046",
+          "turn_count": 1
+        },
+        "019f2292-3ad1-7c20-a7a2-3770ae54d27e": {
+          "thread_id": "019f2292-3ad1-7c20-a7a2-3770ae54d27e",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:08:52.674Z",
+          "last_seen_at": "2026-07-02T17:08:52.674Z",
+          "last_turn_id": "019f23c7-775e-7102-a5c2-b1222eb8ac62",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f23da-3318-7f02-93a9-9052be81849b": {
+      "session_id": "019f23da-3318-7f02-93a9-9052be81849b",
+      "leader_thread_id": "019f23da-be5b-7df0-903f-132f475a758b",
+      "updated_at": "2026-07-02T17:40:26.471Z",
+      "threads": {
+        "019f23da-be5b-7df0-903f-132f475a758b": {
+          "thread_id": "019f23da-be5b-7df0-903f-132f475a758b",
+          "kind": "leader",
+          "first_seen_at": "2026-07-02T17:23:29.121Z",
+          "last_seen_at": "2026-07-02T17:23:29.121Z",
+          "last_turn_id": "019f23da-bf8b-77b2-808f-2b725545affd",
+          "turn_count": 1
+        },
+        "019f23da-3318-7f02-93a9-9052be81849b": {
+          "thread_id": "019f23da-3318-7f02-93a9-9052be81849b",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-02T17:40:26.471Z",
+          "last_seen_at": "2026-07-02T17:40:26.471Z",
+          "last_turn_id": "019f23da-be87-7560-b53e-e54665c684dd",
+          "turn_count": 1
+        }
+      }
+    },
+    "019f25d4-0851-76d2-9734-c28b5a78c836": {
+      "session_id": "019f25d4-0851-76d2-9734-c28b5a78c836",
+      "leader_thread_id": "019f25d4-75d9-7ec2-a933-9fa89f5d6dc2",
+      "updated_at": "2026-07-03T07:26:38.258Z",
+      "threads": {
+        "019f25d4-75d9-7ec2-a933-9fa89f5d6dc2": {
+          "thread_id": "019f25d4-75d9-7ec2-a933-9fa89f5d6dc2",
+          "kind": "leader",
+          "first_seen_at": "2026-07-03T02:35:48.441Z",
+          "last_seen_at": "2026-07-03T02:35:48.441Z",
+          "last_turn_id": "019f25d4-77ca-7192-92eb-dab6bfa745e8",
+          "turn_count": 1
+        },
+        "019f26b5-ed4d-7fd1-bc2a-7e8e72682af2": {
+          "thread_id": "019f26b5-ed4d-7fd1-bc2a-7e8e72682af2",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-03T06:42:05.585Z",
+          "last_seen_at": "2026-07-03T06:42:05.585Z",
+          "last_turn_id": "019f26b5-f0dc-7b51-8e00-f9ec69169e3b",
+          "turn_count": 1
+        },
+        "019f26b5-cdaf-7b92-b53f-00a25b4b5787": {
+          "thread_id": "019f26b5-cdaf-7b92-b53f-00a25b4b5787",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-03T06:45:06.918Z",
+          "last_seen_at": "2026-07-03T06:45:06.918Z",
+          "last_turn_id": "019f26b5-d04b-7101-8f5a-d8f35a2e7f84",
+          "turn_count": 1
+        },
+        "019f25d4-0851-76d2-9734-c28b5a78c836": {
+          "thread_id": "019f25d4-0851-76d2-9734-c28b5a78c836",
+          "kind": "subagent",
+          "first_seen_at": "2026-07-03T06:47:31.635Z",
+          "last_seen_at": "2026-07-03T07:26:38.258Z",
+          "last_turn_id": "019f26c7-ce89-7e61-a487-78e38ad3df76",
+          "turn_count": 2
+        }
+      }
+    },
+    "019f2636-dfee-7861-9450-9caf987488dd": {
+      "session_id": "019f2636-dfee-7861-9450-9caf987488dd",
+      "leader_thread_id": "019f2636-dfee-7861-9450-9caf987488dd",
+      "updated_at": "2026-07-03T04:23:17.800Z",
+      "threads": {
+        "019f2636-dfee-7861-9450-9caf987488dd": {
+          "thread_id": "019f2636-dfee-7861-9450-9caf987488dd",
+          "kind": "leader",
+          "first_seen_at": "2026-07-03T04:23:17.800Z",
+          "last_seen_at": "2026-07-03T04:23:17.800Z",
+          "last_turn_id": "019f2636-e428-7342-91e7-585380902cf8",
+          "turn_count": 1
+        }
+      }
+    },
+    "01a0d2f3-011b-7630-a24a-64c51e928731": {
+      "session_id": "01a0d2f3-011b-7630-a24a-64c51e928731",
+      "leader_thread_id": "01a0d2f3-011b-7630-a24a-64c51e928731",
+      "updated_at": "2026-09-24T10:26:36.561Z",
+      "threads": {
+        "01a0d2f3-011b-7630-a24a-64c51e928731": {
+          "thread_id": "01a0d2f3-011b-7630-a24a-64c51e928731",
+          "kind": "leader",
+          "first_seen_at": "2026-09-24T10:26:36.561Z",
+          "last_seen_at": "2026-09-24T10:26:36.561Z",
+          "last_turn_id": "01a0d2f3-01d4-72f3-939d-f190575ddd14",
+          "turn_count": 1
+        }
+      }
+    },
+    "01a0d2f3-0287-7361-9734-5a6f3d393695": {
+      "session_id": "01a0d2f3-0287-7361-9734-5a6f3d393695",
+      "leader_thread_id": "01a0d2f4-1b61-7e52-a911-0abcd61f2175",
+      "updated_at": "2026-09-24T17:53:55.403Z",
+      "threads": {
+        "01a0d2f4-1b61-7e52-a911-0abcd61f2175": {
+          "thread_id": "01a0d2f4-1b61-7e52-a911-0abcd61f2175",
+          "kind": "leader",
+          "first_seen_at": "2026-09-24T10:26:55.218Z",
+          "last_seen_at": "2026-09-24T10:26:55.218Z",
+          "last_turn_id": "01a0d2f4-1bd9-71e3-b8ea-fcc41d7f2002",
+          "turn_count": 1
+        },
+        "01a0d2f3-0287-7361-9734-5a6f3d393695": {
+          "thread_id": "01a0d2f3-0287-7361-9734-5a6f3d393695",
+          "kind": "subagent",
+          "first_seen_at": "2026-09-24T10:30:23.051Z",
+          "last_seen_at": "2026-09-24T17:53:55.403Z",
+          "last_turn_id": "01a0d485-492f-7be3-af6f-754e101171a5",
+          "turn_count": 3
+        }
+      }
+    },
+    "01a0d7e3-80d7-7dc2-8923-d9e51080280a": {
+      "session_id": "01a0d7e3-80d7-7dc2-8923-d9e51080280a",
+      "leader_thread_id": "01a0d7e3-b9e1-7772-b493-87669be33f09",
+      "updated_at": "2026-09-25T09:29:37.602Z",
+      "threads": {
+        "01a0d7e3-b9e1-7772-b493-87669be33f09": {
+          "thread_id": "01a0d7e3-b9e1-7772-b493-87669be33f09",
+          "kind": "leader",
+          "first_seen_at": "2026-09-25T09:27:07.888Z",
+          "last_seen_at": "2026-09-25T09:27:07.888Z",
+          "last_turn_id": "01a0d7e3-ba5c-75a0-9605-97f50d348300",
+          "turn_count": 1
+        },
+        "01a0d7e3-80d7-7dc2-8923-d9e51080280a": {
+          "thread_id": "01a0d7e3-80d7-7dc2-8923-d9e51080280a",
+          "kind": "subagent",
+          "first_seen_at": "2026-09-25T09:29:37.602Z",
+          "last_seen_at": "2026-09-25T09:29:37.602Z",
+          "last_turn_id": "01a0d7e4-7ff7-7c42-8766-34e3c0f54103",
+          "turn_count": 1
+        }
+      }
+    },
+    "01a0d81e-80b8-7e91-a6f0-d92ff7020add": {
+      "session_id": "01a0d81e-80b8-7e91-a6f0-d92ff7020add",
+      "leader_thread_id": "01a0d81e-80b8-7e91-a6f0-d92ff7020add",
+      "updated_at": "2026-09-25T10:37:34.671Z",
+      "threads": {
+        "01a0d81e-80b8-7e91-a6f0-d92ff7020add": {
+          "thread_id": "01a0d81e-80b8-7e91-a6f0-d92ff7020add",
+          "kind": "leader",
+          "first_seen_at": "2026-09-25T10:32:18.999Z",
+          "last_seen_at": "2026-09-25T10:32:18.999Z",
+          "last_turn_id": "01a0d81e-816e-76b1-bcd9-695178c35280",
+          "turn_count": 1
+        },
+        "01a0d7e3-80d7-7dc2-8923-d9e51080280a": {
+          "thread_id": "01a0d7e3-80d7-7dc2-8923-d9e51080280a",
+          "kind": "subagent",
+          "first_seen_at": "2026-09-25T10:37:34.671Z",
+          "last_seen_at": "2026-09-25T10:37:34.671Z",
+          "last_turn_id": "01a0d81e-1de3-70b0-aaca-397b3b887fa8",
+          "turn_count": 1
+        }
+      }
     }
   }
 }
