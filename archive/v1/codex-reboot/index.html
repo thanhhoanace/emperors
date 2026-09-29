@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#191a18" />
+    <meta name="description" content="Emperors: Land of Chaos — quan sát một thiên hạ đang đổi chủ." />
+    <title>Emperors — Land of Chaos</title>
+    <link rel="stylesheet" href="/src/reboot/style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <div id="world" class="world" aria-label="Sa bàn 3D thành Hứa Đô"></div>
+      <div class="grain" aria-hidden="true"></div>
+      <div class="vignette" aria-hidden="true"></div>
+
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-seal" aria-hidden="true">帝</span>
+          <span class="brand-copy"><strong>EMPERORS</strong><small>LAND OF CHAOS</small></span>
+        </div>
+        <div class="topbar-center"><span class="live-dot"></span><span>CẢNH DỰNG TƯƠNG TÁC</span><span class="topbar-rule"></span><span>CUỐI ĐÔNG HÁN</span></div>
+        <div class="topbar-right"><span id="day-label">NGÀY 12 · THÁNG 8 · NĂM 200</span><button id="rulers-toggle" class="faction-toggle" type="button" aria-label="Xem các thế lực" aria-expanded="false">THẾ LỰC</button></div>
+      </header>
+
+      <section class="intro" aria-labelledby="city-title">
+        <div class="eyebrow"><span class="eyebrow-line"></span> DỰNG LẠI THIÊN HẠ <span class="eyebrow-line"></span></div>
+        <div class="chapter">01 <span>/</span> TRUNG NGUYÊN</div>
+        <h1 id="city-title">Hứa Đô</h1>
+        <p class="intro-subtitle">Dưới mái ngói của thiên tử,<br />một cuộc chiến khác đang bắt đầu.</p>
+        <div class="intro-divider"></div>
+        <p class="intro-context">Năm Kiến An thứ năm. Tào Tháo giữ triều đình trong tay. Bốn vị hoàng đế từ những triều đại chưa từng tồn tại ở thời này vừa xuất hiện.</p>
+        <button id="focus-city" class="text-action" type="button">KHÁM PHÁ THÀNH <span aria-hidden="true">↗</span></button>
+      </section>
+
+      <aside class="intelligence" aria-label="Tình hình chiến cục">
+        <div class="panel-kicker">THIÊN HẠ LÚC NÀY <span>↗</span></div>
+        <div class="intelligence-header"><strong>Gió đổi chiều</strong><span>07 THẾ LỰC</span></div>
+        <p>Những đế vương chưa thuộc về thời đại này đang tìm chỗ đứng giữa các chư hầu.</p>
+        <div class="ruler-list" id="ruler-list">
+          <button class="ruler active" type="button" data-ruler="tao"><span class="ruler-mark tao">曹</span><span class="ruler-info"><strong>Tào Tháo</strong><small>Hứa Đô · Trung Nguyên</small></span><span class="ruler-status">ĐƯƠNG QUYỀN</span></button>
+          <button class="ruler" type="button" data-ruler="ly"><span class="ruler-mark ly">李</span><span class="ruler-info"><strong>Lý Thế Dân</strong><small>Vừa xuất hiện</small></span><span class="ruler-status">ẨN MÌNH</span></button>
+          <button class="ruler" type="button" data-ruler="tan"><span class="ruler-mark tan">秦</span><span class="ruler-info"><strong>Tần Thủy Hoàng</strong><small>Vừa xuất hiện</small></span><span class="ruler-status">ẨN MÌNH</span></button>
+          <button class="ruler" type="button" data-ruler="chu"><span class="ruler-mark chu">朱</span><span class="ruler-info"><strong>Chu Nguyên Chương</strong><small>Vừa xuất hiện</small></span><span class="ruler-status">ẨN MÌNH</span></button>
+          <button class="ruler" type="button" data-ruler="luu"><span class="ruler-mark luu">劉</span><span class="ruler-info"><strong>Lưu Triệt</strong><small>Vừa xuất hiện</small></span><span class="ruler-status">ẨN MÌNH</span></button>
+        </div>
+        <button id="rulers-expand" class="panel-footer" type="button">XEM BỐI CẢNH NHÂN VẬT <span>→</span></button>
+      </aside>
+
+      <div class="world-labels" aria-label="Địa điểm có thể chọn">
+        <button class="world-pin" id="pin-palace" type="button" data-location="palace"><span class="pin-dot"></span><span>HOÀNG CUNG</span></button>
+        <button class="world-pin" id="pin-market" type="button" data-location="market"><span class="pin-dot"></span><span>TÂY THỊ</span></button>
+        <button class="world-pin" id="pin-gate" type="button" data-location="gate"><span class="pin-dot hot"></span><span>NAM MÔN</span></button>
+      </div>
+
+      <section class="selection" id="selection" aria-live="polite">
+        <div class="selection-top"><span id="selection-type">THÀNH TRÌ</span><button id="selection-close" type="button" aria-label="Đóng thông tin">×</button></div>
+        <h2 id="selection-title">Hứa Đô</h2>
+        <p id="selection-body">Kinh đô trong tay Tào Tháo. Từ đây, mệnh lệnh của triều Hán đi khắp Trung Nguyên.</p>
+        <span id="selection-meta">CHỦ THÀNH · TÀO THÁO</span>
+      </section>
+
+      <div class="compass" aria-hidden="true"><span>北</span><i></i><small>BẮC</small></div>
+      <div class="view-hint">KÉO ĐỂ XOAY <span>·</span> CUỘN ĐỂ THAY ĐỔI GÓC NHÌN</div>
+
+      <footer class="chronicle">
+        <div class="chronicle-heading"><span>BIÊN NIÊN</span><strong id="event-heading">Một điềm lạ ở Nam Môn</strong><small id="event-counter">01 / 03</small></div>
+        <div class="chronicle-track" id="chronicle-track">
+          <button class="event active" type="button" data-event="0"><span class="event-time">NGÀY 12</span><span class="event-tick"></span><span class="event-name">Người lạ trước cổng thành</span></button>
+          <button class="event" type="button" data-event="1"><span class="event-time">NGÀY 13</span><span class="event-tick"></span><span class="event-name">Tin đồn lan khắp Tây Thị</span></button>
+          <button class="event" type="button" data-event="2"><span class="event-time">NGÀY 14</span><span class="event-tick"></span><span class="event-name">Triều đình triệu kiến</span></button>
+        </div>
+        <div class="playback"><button id="play-toggle" type="button" class="play-button" aria-label="Bắt đầu diễn biến" aria-pressed="false">▶</button><button id="speed-toggle" type="button" class="speed-button" aria-label="Tốc độ diễn biến">1×</button><span>DIỄN BIẾN</span></div>
+      </footer>
+    </main>
+    <script type="module" src="/src/reboot/main.js"></script>
+  </body>
+</html>
